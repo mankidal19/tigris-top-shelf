@@ -1901,7 +1901,7 @@
  },
  "about|series|walking through the village": {
   "url": "",
-  "at": "2026-11-21"
+  "at": "2026-11-29"
  },
  "about|series|we re going to be talking about the milwaukee brewers team for a long time": {
   "url": "",
@@ -2309,7 +2309,7 @@
  },
  "series|walking through the village": {
   "url": null,
-  "at": "2026-11-21"
+  "at": "2026-11-29"
  },
  "series|weekly idol": {
   "url": "https://static.tvmaze.com/uploads/images/original_untouched/223/557543.jpg",
@@ -4527,6 +4527,10 @@
   "url": null,
   "at": "2026-11-16"
  },
+ "sports|uci world tour highlights paris tours": {
+  "url": null,
+  "at": "2026-11-29"
+ },
  "sports|uefa champions league aek athens vs real madrid md4": {
   "url": "https://r2.thesportsdb.com/images/media/event/thumb/j9cphu1787915677.jpg",
   "at": "2026-11-04"
@@ -5173,7 +5177,7 @@
  },
  "youtube|tv1|eksplorasi halal ulangan": {
   "url": null,
-  "at": "2026-11-20"
+  "at": "2026-11-29"
  },
  "youtube|tv1|etnisiti": {
   "url": null,
@@ -5514,6 +5518,10 @@
  "youtube|tv2|fantasi cinta dobi": {
   "url": null,
   "at": "2026-11-22"
+ },
+ "youtube|tv2|farah syakira": {
+  "url": "https://i.ytimg.com/vi/L0HDgBEJaNg/hq720.jpg",
+  "at": "2026-11-29"
  },
  "youtube|tv2|food magic 4": {
   "url": null,
