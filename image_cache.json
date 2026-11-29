@@ -2477,7 +2477,7 @@
  },
  "sports|2026 fim motomini world series final valencia 160cc 190cc": {
   "url": null,
-  "at": "2026-11-26"
+  "at": "2026-11-29"
  },
  "sports|2026 global champions league rabat highlights": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/r4805d1784729827.jpg",
@@ -3295,9 +3295,17 @@
   "url": null,
   "at": "2026-11-28"
  },
+ "sports|caf cl simba sc vs orlando pirates": {
+  "url": null,
+  "at": "2026-11-29"
+ },
  "sports|caf super cup sundowns vs usm alger": {
   "url": null,
   "at": "2026-11-09"
+ },
+ "sports|caf wcl as far women vs sundowns ladies final": {
+  "url": null,
+  "at": "2026-11-29"
  },
  "sports|caf wcl as far women vs usfas bamako l": {
   "url": null,
@@ -3918,6 +3926,10 @@
  "sports|laliga real sociedad vs rayo vallecano": {
   "url": "https://r2.thesportsdb.com/images/media/event/thumb/ac9ido1784904574.jpg",
   "at": "2026-11-13"
+ },
+ "sports|laliga real sociedad vs sevilla l": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
+  "at": "2026-11-29"
  },
  "sports|laliga rookies yassir zabiri": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
@@ -4935,6 +4947,10 @@
   "url": null,
   "at": "2026-11-23"
  },
+ "sports|women s team golf league s1 detroit vs atlanta": {
+  "url": null,
+  "at": "2026-11-29"
+ },
  "sports|women s team golf league s1 detroit vs los angeles": {
   "url": null,
   "at": "2026-11-11"
@@ -5701,7 +5717,7 @@
  },
  "youtube|tv2|teristimewa sr 1": {
   "url": null,
-  "at": "2026-11-23"
+  "at": "2026-11-29"
  },
  "youtube|tv2|the last tycoon": {
   "url": null,
@@ -6246,6 +6262,10 @@
  "youtube|tv9|oddbods season 4": {
   "url": "https://i.ytimg.com/vi/RZbNJlUatQY/hq720.jpg",
   "at": "2026-11-09"
+ },
+ "youtube|tv9|omg the series": {
+  "url": null,
+  "at": "2026-11-29"
  },
  "youtube|tv9|orang iklan u": {
   "url": null,
