@@ -1139,6 +1139,10 @@
   "url": "",
   "at": "2026-11-01"
  },
+ "about|series|fbi international": {
+  "url": "Drama Crime   FBI: International  follows the elite operatives of the Federal Bureau of Investigation's International Fly Team. Headquartered in Budapest, they travel the world with the mission of tracking and neutralizing threats against American citizens wherever they may be. Not allowed to carry guns, the Fly Team relies on intelligence, quick thinking and pure brawn as they put their lives on the line to protect the U.S. and its people.",
+  "at": "2026-11-30"
+ },
  "about|series|fbi most wanted": {
   "url": "Drama Crime   FBI: Most Wanted  is a high-stakes drama that focuses on the Fugitive Task Force, which relentlessly tracks and captures the notorious criminals on the Bureau's Most Wanted list. Seasoned agent Jess LaCroix oversees the highly skilled team that functions as a mobile undercover unit that is always out in the field, pursuing those who are most desperate to elude justice.",
   "at": "2026-11-01"
@@ -1461,7 +1465,7 @@
  },
  "about|series|painfully delicious": {
   "url": "",
-  "at": "2026-11-21"
+  "at": "2026-11-30"
  },
  "about|series|percy jackson the olympians": {
   "url": "",
@@ -2035,6 +2039,10 @@
   "url": null,
   "at": "2026-11-28"
  },
+ "series|fbi international": {
+  "url": "https://static.tvmaze.com/uploads/images/original_untouched/358/897008.jpg",
+  "at": "2026-11-30"
+ },
  "series|fbi most wanted": {
   "url": "https://static.tvmaze.com/uploads/images/original_untouched/205/513036.jpg",
   "at": "2026-11-01"
@@ -2113,7 +2121,7 @@
  },
  "series|painfully delicious": {
   "url": null,
-  "at": "2026-11-21"
+  "at": "2026-11-30"
  },
  "series|private eyes": {
   "url": "https://static.tvmaze.com/uploads/images/original_untouched/113/282689.jpg",
@@ -3147,6 +3155,10 @@
   "url": null,
   "at": "2026-11-29"
  },
+ "sports|caf cl young africans vs mc alger": {
+  "url": null,
+  "at": "2026-11-30"
+ },
  "sports|caf super cup sundowns vs usm alger": {
   "url": null,
   "at": "2026-11-09"
@@ -3614,6 +3626,10 @@
  "sports|laliga barcelona vs villarreal": {
   "url": "https://r2.thesportsdb.com/images/media/event/thumb/bbmggv1784904578.jpg",
   "at": "2026-11-23"
+ },
+ "sports|laliga celta vigo vs villarreal": {
+  "url": "https://r2.thesportsdb.com/images/media/event/thumb/t9pdij1784904596.jpg",
+  "at": "2026-11-30"
  },
  "sports|laliga deportivo vs osasuna": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
@@ -4266,6 +4282,10 @@
  "sports|super lig galatasaray vs samsunspor l": {
   "url": null,
   "at": "2026-11-21"
+ },
+ "sports|super lig goztepe vs trabzonspor l": {
+  "url": null,
+  "at": "2026-11-30"
  },
  "sports|super lig kasimpasa vs besiktas": {
   "url": null,
@@ -5049,7 +5069,7 @@
  },
  "youtube|tv1|kasih malisa ulangan": {
   "url": null,
-  "at": "2026-11-24"
+  "at": "2026-11-30"
  },
  "youtube|tv1|kronologi si penjual roti ulangan": {
   "url": null,
@@ -5906,6 +5926,10 @@
  "youtube|tv9|calon mertua u melalui alpine": {
   "url": null,
   "at": "2026-11-01"
+ },
+ "youtube|tv9|cinta seorang patriot u": {
+  "url": null,
+  "at": "2026-11-30"
  },
  "youtube|tv9|cinta tiga segi": {
   "url": "https://i.ytimg.com/vi/KtouEYo8XTw/hq720.jpg",
