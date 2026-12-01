@@ -1,73 +1,73 @@
 {
   "com.netflix.ninja": [
     {
-      "title": "The Adam Ray Show",
-      "meta": "Netflix · S1 E27 · Out Fri 27 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/632/1580086.jpg",
+      "title": "Sunshine Through the Rain",
+      "meta": "Netflix · #9 in TV",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/650/1625305.jpg",
+      "source": "Top 10 in Malaysia"
+    },
+    {
+      "title": "Tomb Raider King",
+      "meta": "Netflix · #7 in TV · New this week",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/627/1569871.jpg",
+      "source": "Top 10 in Malaysia"
+    },
+    {
+      "title": "Trinity",
+      "meta": "Netflix · S1 · 7 episodes · New today",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/649/1624492.jpg",
       "source": "New on Netflix"
     },
     {
-      "title": "Legevakta",
-      "meta": "Netflix · S1 · 7 episodes · Out Thu 26 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633847.jpg",
+      "title": "Collect & Praise",
+      "meta": "Netflix · S1 · 6 episodes · New today",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635505.jpg",
       "source": "New on Netflix"
     },
     {
-      "title": "Toos: De van der Valk ontvoering",
-      "meta": "Netflix · S1 · 6 episodes · Out Thu 26 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633877.jpg",
-      "source": "New on Netflix"
-    },
-    {
-      "title": "Paskong Pinoy",
-      "meta": "Netflix · S1 · 4 episodes · Out Thu 26 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633871.jpg",
-      "source": "New on Netflix"
-    },
-    {
-      "title": "Allegedly with Ellison Barber",
-      "meta": "Netflix · S1 E31 · Out Wed 25 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/641/1603343.jpg",
+      "title": "Honey Trap",
+      "meta": "Netflix · S1 · 5 episodes · New today",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635511.jpg",
       "source": "New on Netflix"
     }
   ],
   "com.amazon.amazonvideo.livingroom": [
     {
-      "title": "The Boy Who Stole Billions?",
-      "meta": "Prime Video · S1 · 3 episodes · New today",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635295.jpg",
+      "title": "Alan Carr's Great Big Bucket List",
+      "meta": "Prime Video · S1 · 4 episodes · Out Fri 27 Nov",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/650/1625407.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "The Lord of the Rings: The Rings of Power",
-      "meta": "Prime Video · S3 · 2 episodes · Out Tue 24 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/396/990035.jpg",
+      "title": "A Tale of the Secret Saint",
+      "meta": "Prime Video · S1 E11 · Coming Sat 5 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/641/1602819.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "Blade Runner 2099",
-      "meta": "Prime Video · S1 · 8 episodes · Out Tue 24 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/633/1584393.jpg",
+      "title": "The Chosen",
+      "meta": "Prime Video · S6 E6 · Coming Sun 6 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/383/958755.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "Quiz from God",
-      "meta": "Prime Video · S1 E1 · Coming Fri 4 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633707.jpg",
+      "title": "Rock, Paper, Landmines",
+      "meta": "Prime Video · S1 · 6 episodes · Out Fri 13 Nov",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630990.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "Demons' Crest",
-      "meta": "Prime Video · S1 E4 · Out Fri 20 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/653/1632554.jpg",
+      "title": "Mírame así, el camino de Noa",
+      "meta": "Prime Video · S1 · 4 episodes · Out Fri 13 Nov",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633145.jpg",
       "source": "New on Prime Video"
     }
   ],
   "com.google.android.youtube.tv": [
     {
-      "title": "YUQI 'Stay' SPECIAL CLIP",
-      "meta": "YouTube · i-dle (아이들) · 4 min",
-      "image": "https://i.ytimg.com/vi/7EDdR40UCjA/hq720.jpg",
+      "title": "TAEYEON 태연 'Unspecial' MV",
+      "meta": "YouTube · SMTOWN · 4 min",
+      "image": "https://i.ytimg.com/vi/facbcD1b2B4/hq720.jpg",
       "source": "Recommended for you"
     },
     {
@@ -77,54 +77,54 @@
       "source": "Watched before"
     },
     {
-      "title": "I've Been Keeping This A Secret",
-      "meta": "YouTube · Marques Brownlee · 18 min",
-      "image": "https://i.ytimg.com/vi/-Cd_JmKG1SM/hq720.jpg",
+      "title": "You Were Right About my Braces",
+      "meta": "YouTube · Linus Tech Tips · 15 min",
+      "image": "https://i.ytimg.com/vi/dei21VQ_NuU/hq720.jpg",
       "source": "Recommended for you"
     },
     {
-      "title": "[HIGHLIGHTS] SHAHIR TERSINGKIR, UMUM HASRAT BERSARA - GV FANTASIA #CelcomDigiGV13 #Power5GTanpaHad",
-      "meta": "YouTube · Astro Gempak · 7 min",
-      "image": "https://i.ytimg.com/vi/2rUFj4q_9oI/hq720.jpg",
+      "title": "The Truth About Avengers: Doomsday - You Need To See This",
+      "meta": "YouTube · SkipTheLore · 10 min",
+      "image": "https://i.ytimg.com/vi/K29l0kXHVZg/hq720.jpg",
       "source": "Recommended for you"
     },
     {
-      "title": "This $70,000 Chinese Car DOES Everything",
-      "meta": "YouTube · Auto Focus · 21 min",
-      "image": "https://i.ytimg.com/vi/9IkxOK92Xvs/hq720.jpg",
+      "title": "Acton Academy KL: Learner-Driven Education in 🇲🇾 ft. Jia Hong Tan - Yum Cha Sessions #209",
+      "meta": "YouTube · Yum Cha Sessions · 2 h 43 min",
+      "image": "https://i.ytimg.com/vi/WZm3e6ej3P0/hq720.jpg",
       "source": "Recommended for you"
     }
   ],
   "com.tm.unifitv.tv": [
     {
       "source": "On TV now",
-      "title": "SPANAR JAYA X",
-      "meta": "TV3 · Now until 1:30 PM",
-      "image": "https://i.ytimg.com/vi/TjB3X3sniLs/hq720.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "The Practical Guide to Love",
-      "meta": "tvN HD · Now until 1:35 PM",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/612/1530078.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "FRUITS BASKET",
-      "meta": "Animax · Now until 1:10 PM",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/120-PautbsS8uEAe.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "A-League Men 26/27 MW 6 - Central Coast Mariners vs Auckland FC",
-      "meta": "SPOTV · Now until 1:30 PM",
-      "image": "https://r2.thesportsdb.com/images/media/event/thumb/gbtlnm1758094805.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "2026 MotoGP Rd 22 Motul Grand Prix of Valencia - Qualifying/Sprint",
-      "meta": "SPOTV2 · Now until 4:25 PM",
+      "title": "Valencia MotoGP 2027 Official Test - Session 1",
+      "meta": "SPOTV2 · Live · Now until 8:20 PM",
       "image": "https://r2.thesportsdb.com/images/media/league/fanart/vvwuxq1432213976.jpg"
+    },
+    {
+      "source": "On TV now",
+      "title": "RINDU KASIH 2",
+      "meta": "TV3 · Now until 7:00 PM",
+      "image": "https://i.ytimg.com/vi/r_ULN7KU3zQ/hq720.jpg"
+    },
+    {
+      "source": "On TV now",
+      "title": "SUPA STRIKAS (SEASON 4 - 6)",
+      "meta": "TV9 · Now until 7:00 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/01A5D01A-1DAE-4E0F-8003-0B570E9F474E/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "On TV now",
+      "title": "Painfully Delicious!",
+      "meta": "tvN HD · Now until 7:25 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/E81EA250-61A3-4778-9E6D-4648A2E391A1/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "On TV now",
+      "title": "WITCH WATCH",
+      "meta": "Animax · Now until 7:10 PM",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/180367-Kpxveeh3Q3cm.jpg"
     }
   ],
   "my.gov.rtm.tv": [
@@ -148,47 +148,47 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "BERITA TENGAH HARI",
-      "meta": "TV1 · Now until 1:30 PM",
-      "image": "https://i.ytimg.com/vi/91zPpx_uCWM/hq720.jpg"
+      "title": "Amanat Wasiat Sumayyah (Ulangan)",
+      "meta": "TV1 · Now until 7:44 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
       "source": "On RTMKlik",
-      "title": "The Write One",
-      "meta": "TV2 · Now until 2:00 PM",
-      "image": "https://i.ytimg.com/vi/wKC8eO9TOuk/hq720.jpg"
+      "title": "BERITA MANDARIN",
+      "meta": "TV2 · Now until 7:00 PM",
+      "image": "https://i.ytimg.com/vi/sb_pcLnAYGQ/hq720.jpg"
     }
   ],
   "com.vuclip.viu.tv": [
     {
-      "title": "Bayangan Dendam",
-      "meta": "Viu · #2 trending in Malaysia",
-      "image": "https://prod-images.viu.com/2187216814/2d2dd8da5a6cf351940dbbb8bed3464df83d0d17?im=Resize,width=1280",
+      "title": "The Rules",
+      "meta": "Viu · #1 trending in Malaysia",
+      "image": "https://prod-images.viu.com/1375146905/dd1e7f22031649f20cbcbbcee350d7e162f9091d?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Running Man (2026)",
-      "meta": "Viu · #4 trending in Malaysia",
-      "image": "https://prod-images.viu.com/617743966/78ea26f138eae0e1eb0dfd72d07efad90216f581?im=Resize,width=1280",
+      "title": "Wali Dalam Tangisan",
+      "meta": "Viu · #3 trending in Malaysia",
+      "image": "https://prod-images.viu.com/3728650868/d4a3251afb48290b3cd150bed36a658eb3700305?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Abang Imam Minah Skuter",
-      "meta": "Viu · #5 trending in Malaysia",
-      "image": "https://prod-images.viu.com/2206944558/4577d4a7bf78e18641458f2f62e45c6738b52b92?im=Resize,width=1280",
+      "title": "Seadanya Kita",
+      "meta": "Viu · #7 trending in Malaysia",
+      "image": "https://prod-images.viu.com/2527637183/deb85e2e177f30142420afa5c6f5356402f292b8?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "The Hidden Hand (Dia Perempuan Sialan)",
-      "meta": "Viu · #6 trending in Malaysia",
-      "image": "https://prod-images.viu.com/4112872894/70072b138b2c583b98355e629c9f9fe44ca476f3?im=Resize,width=1280",
+      "title": "Good Partner 2",
+      "meta": "Viu · #8 trending in Malaysia",
+      "image": "https://prod-images.viu.com/1526870793/f9053745d62e4cdac6437656f29d1839ca1d72d9?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Satu, Dua... Dia?",
-      "meta": "Viu · #9 trending in Malaysia",
-      "image": "https://prod-images.viu.com/1335697735/f0382db00f9d504bebf24070053eb32a7466d87c?im=Resize,width=1280",
-      "source": "Trending in Malaysia"
+      "title": "The Rules Episode 7 Preview",
+      "meta": "Viu · Viu Original · New on Viu Scene",
+      "image": "https://www.viu.com/ott/viuscene/wp-content/uploads/2026/11/the-rules-episode-7-dear-den-counter-sunny-mart.jpeg",
+      "source": "New on Viu"
     }
   ]
 }
