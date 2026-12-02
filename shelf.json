@@ -97,34 +97,34 @@
   ],
   "com.tm.unifitv.tv": [
     {
-      "source": "On TV now",
-      "title": "2026 World Bowls Series Finals, Kuala Lumpur - Day 1",
-      "meta": "SPOTV2 · Live · Now until 8:00 PM",
+      "source": "Live soon",
+      "title": "2026 World Bowls Series Finals, Kuala Lumpur - Day 2",
+      "meta": "SPOTV2 · Live · 8:00 AM – 6:30 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.jpg?width=1280"
     },
     {
       "source": "On TV now",
-      "title": "TERTULIS KITA SAMPAI SYURGA",
-      "meta": "TV3 · Now until 8:00 PM",
-      "image": "https://i.ytimg.com/vi/w-RuhrrdjMQ/hq720.jpg"
+      "title": "BACAAN YASIN 2025",
+      "meta": "TV9 · Now until 6:20 AM",
+      "image": "https://i.ytimg.com/vi/AKNNfW2XYuI/hq720.jpg"
     },
     {
       "source": "On TV now",
-      "title": "HARITH FAYYADH",
-      "meta": "TV9 · Now until 8:40 PM",
-      "image": "https://i.ytimg.com/vi/4yPzZRrUpDY/hq720.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "Sixth Sense: B-side",
-      "meta": "tvN HD · Now until 8:35 PM",
+      "title": "Walking Through The Village",
+      "meta": "tvN HD · Now until 7:05 AM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/E81EA250-61A3-4778-9E6D-4648A2E391A1/0-16x9.jpg?width=1280"
     },
     {
       "source": "On TV now",
-      "title": "BLACK CLOVER",
-      "meta": "Animax · Now until 8:10 PM",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/97940-1URQdQ4U1a0b.jpg"
+      "title": "2026 LET: Andalucia Costa Del Sol Open De Espana - Day 2",
+      "meta": "SPOTV · Now until 6:30 AM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/75E45C13-621B-44EB-86F1-35C8C3DCB7E1/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "On TV now",
+      "title": "LaLiga - Barcelona vs Atletico Madrid (L)",
+      "meta": "beIN SPORTS 1 · Now until 6:30 AM",
+      "image": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg"
     }
   ],
   "my.gov.rtm.tv": [
@@ -148,15 +148,15 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "LIVE : KANTA 744",
-      "meta": "TV1 · Now until 8:00 PM",
+      "title": "Fikrah 2026 (Ulangan)",
+      "meta": "TV1 · Now until 7:00 AM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
       "source": "On RTMKlik",
-      "title": "BERITA TAMIL",
-      "meta": "TV2 · Now until 8:00 PM",
-      "image": "https://i.ytimg.com/vi/TekL3OKEIF0/hqdefault.jpg"
+      "title": "Farah Syakira",
+      "meta": "TV2 · Now until 7:00 AM",
+      "image": "https://i.ytimg.com/vi/L0HDgBEJaNg/hq720.jpg"
     }
   ],
   "com.vuclip.viu.tv": [
