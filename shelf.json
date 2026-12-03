@@ -1,81 +1,69 @@
 {
   "com.netflix.ninja": [
     {
-      "title": "Hot Ones: Extra Heat",
-      "meta": "Netflix · S1 E3 · New today",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635894.jpg",
+      "title": "Love Is Blind Habibi",
+      "meta": "Netflix · S2 E11 · New today",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/654/1636516.jpg",
       "source": "New on Netflix"
     },
     {
-      "title": "World War II: Behind Enemy Lines",
-      "meta": "Netflix · S1 · 4 episodes · New today",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635898.jpg",
+      "title": "Pride and Prejudice",
+      "meta": "Netflix · S1 · 6 episodes · New today",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634991.jpg",
       "source": "New on Netflix"
     },
     {
-      "title": "The Adam Ray Show",
-      "meta": "Netflix · S1 E27 · Out Fri 27 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/632/1580086.jpg",
+      "title": "Empress of Flames",
+      "meta": "Netflix · S1 · 6 episodes · New today",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635280.jpg",
       "source": "New on Netflix"
     },
     {
-      "title": "The Hunting Wives",
-      "meta": "Netflix · S2 · 8 episodes · Out Thu 26 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/579/1448884.jpg",
+      "title": "Ilhados com a Sogra",
+      "meta": "Netflix · S4 · 4 episodes · Out Wed 2 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635910.jpg",
       "source": "New on Netflix"
     },
     {
-      "title": "Fool Night",
-      "meta": "Netflix · S1 · 12 episodes · Out Thu 26 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/629/1574764.jpg",
+      "title": "Il Capo Perfetto",
+      "meta": "Netflix · S1 · 6 episodes · Out Wed 2 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635905.jpg",
       "source": "New on Netflix"
     }
   ],
   "com.amazon.amazonvideo.livingroom": [
     {
-      "title": "The Boy Who Stole Billions?",
-      "meta": "Prime Video · S1 · 3 episodes · Out Mon 30 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635295.jpg",
+      "title": "Alan Carr's Great Big Bucket List",
+      "meta": "Prime Video · S1 · 4 episodes · Out Fri 27 Nov",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/650/1625407.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "Quiz from God",
-      "meta": "Prime Video · S1 E1 · Coming Fri 4 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633707.jpg",
+      "title": "A Tale of the Secret Saint",
+      "meta": "Prime Video · S1 E11 · Coming Sat 5 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/641/1602819.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "The Lord of the Rings: The Rings of Power",
-      "meta": "Prime Video · S3 · 2 episodes · Out Tue 24 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/396/990035.jpg",
+      "title": "The Chosen",
+      "meta": "Prime Video · S6 E6 · Coming Sun 6 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/383/958755.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "Blade Runner 2099",
-      "meta": "Prime Video · S1 · 8 episodes · Out Tue 24 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/633/1584393.jpg",
+      "title": "Rock, Paper, Landmines",
+      "meta": "Prime Video · S1 · 6 episodes · Out Fri 13 Nov",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630990.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "Demons' Crest",
-      "meta": "Prime Video · S1 E4 · Out Fri 20 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/653/1632554.jpg",
+      "title": "Mírame así, el camino de Noa",
+      "meta": "Prime Video · S1 · 4 episodes · Out Fri 13 Nov",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633145.jpg",
       "source": "New on Prime Video"
     }
   ],
   "com.google.android.youtube.tv": [
-    {
-      "title": "2026 Winter With US : Christmas Recipe 'Christmas Recipe' MV",
-      "meta": "YouTube · WITHUS · 3 min",
-      "image": "https://i.ytimg.com/vi/kdQsPNkrIEI/hq720.jpg",
-      "source": "Recommended for you"
-    },
-    {
-      "title": "This $70,000 Chinese Car DOES Everything",
-      "meta": "YouTube · Auto Focus · 21 min",
-      "image": "https://i.ytimg.com/vi/9IkxOK92Xvs/hq720.jpg",
-      "source": "Recommended for you"
-    },
     {
       "title": "AL-MA'THURAT AS-SUGHRA (Bacaan Pagi) oleh Ustaz Khairul Anuar Basri | المأثورات الصغرى",
       "meta": "YouTube · 27 min",
@@ -83,48 +71,60 @@
       "source": "Watched before"
     },
     {
-      "title": "THE SQUAD | IVE - Renegade MV",
-      "meta": "YouTube · STARSHIP · 3 min",
-      "image": "https://i.ytimg.com/vi/Zsxo-9dW_2Y/hq720.jpg",
+      "title": "TAEYEON 태연 'Unspecial' MV",
+      "meta": "YouTube · SMTOWN · 4 min",
+      "image": "https://i.ytimg.com/vi/facbcD1b2B4/hq720.jpg",
       "source": "Recommended for you"
     },
     {
-      "title": "The iPhone Duo’s Bizarre Comeback",
-      "meta": "YouTube · Mrwhosetheboss · 11 min",
-      "image": "https://i.ytimg.com/vi/SyLzrF7LeUY/hq720.jpg",
+      "title": "Akim • MAHAKARYA CINTA @ Gegar Vaganza Fantasia • F8Buzz React X Cikgu Sarah Ismail",
+      "meta": "YouTube · F8Buzz · 16 min",
+      "image": "https://i.ytimg.com/vi/jQVrbVYLq1A/hq720.jpg",
+      "source": "Recommended for you"
+    },
+    {
+      "title": "You Were Right About my Braces",
+      "meta": "YouTube · Linus Tech Tips · 15 min",
+      "image": "https://i.ytimg.com/vi/dei21VQ_NuU/hq720.jpg",
+      "source": "Recommended for you"
+    },
+    {
+      "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS | Premier League 2026/27",
+      "meta": "YouTube · Chelsea Football Club · 2 min",
+      "image": "https://i.ytimg.com/vi/4n0TIK2XJ3Q/hq720.jpg",
       "source": "Recommended for you"
     }
   ],
   "com.tm.unifitv.tv": [
     {
       "source": "Live soon",
-      "title": "2026 World Bowls Series Finals, Kuala Lumpur - Day 2",
-      "meta": "SPOTV2 · Live · 8:00 AM – 6:30 PM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.jpg?width=1280"
-    },
-    {
-      "source": "On TV now",
-      "title": "BACAAN YASIN 2025",
-      "meta": "TV9 · Now until 6:20 AM",
-      "image": "https://i.ytimg.com/vi/AKNNfW2XYuI/hq720.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "Walking Through The Village",
-      "meta": "tvN HD · Now until 7:05 AM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/E81EA250-61A3-4778-9E6D-4648A2E391A1/0-16x9.jpg?width=1280"
-    },
-    {
-      "source": "On TV now",
-      "title": "2026 LET: Andalucia Costa Del Sol Open De Espana - Day 2",
-      "meta": "SPOTV · Now until 6:30 AM",
+      "title": "Roshn Saudi League 26/27 - MD 14 Al Hilal vs Diriyah",
+      "meta": "SPOTV · Live · 1:25 AM – 3:30 AM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/75E45C13-621B-44EB-86F1-35C8C3DCB7E1/0-16x9.jpg?width=1280"
     },
     {
       "source": "On TV now",
-      "title": "LaLiga - Barcelona vs Atletico Madrid (L)",
-      "meta": "beIN SPORTS 1 · Now until 6:30 AM",
-      "image": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg"
+      "title": "FIRST LADY",
+      "meta": "TV3 · Now until 12:00 AM",
+      "image": "https://i.ytimg.com/vi/CQaZ4wggLH4/hqdefault.jpg"
+    },
+    {
+      "source": "On TV now",
+      "title": "SCARLET HEART",
+      "meta": "TV9 · Now until 11:30 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/01A5D01A-1DAE-4E0F-8003-0B570E9F474E/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "On TV now",
+      "title": "World Dice Tour 4",
+      "meta": "tvN HD · Now until 12:25 AM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/E81EA250-61A3-4778-9E6D-4648A2E391A1/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "On TV now",
+      "title": "2026 FIA TCR World Tour, Macau - Round 19 Race",
+      "meta": "SPOTV2 · Now until 11:25 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.jpg?width=1280"
     }
   ],
   "my.gov.rtm.tv": [
@@ -148,47 +148,47 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "Fikrah 2026 (Ulangan)",
-      "meta": "TV1 · Now until 7:00 AM",
+      "title": "Skuad JPJ 2.0",
+      "meta": "TV1 · Now until 11:30 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
       "source": "On RTMKlik",
-      "title": "Farah Syakira",
-      "meta": "TV2 · Now until 7:00 AM",
-      "image": "https://i.ytimg.com/vi/L0HDgBEJaNg/hq720.jpg"
+      "title": "Cobra Kai S1-S4",
+      "meta": "TV2 · Now until 12:00 AM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/907F5B90-0688-4EC2-ABEF-A69F7C842287/0-16x9.jpg?width=1280"
     }
   ],
   "com.vuclip.viu.tv": [
     {
-      "title": "Bayangan Dendam",
-      "meta": "Viu · #2 trending in Malaysia",
-      "image": "https://prod-images.viu.com/2187216814/2d2dd8da5a6cf351940dbbb8bed3464df83d0d17?im=Resize,width=1280",
+      "title": "The Rules",
+      "meta": "Viu · #1 trending in Malaysia",
+      "image": "https://prod-images.viu.com/1375146905/dd1e7f22031649f20cbcbbcee350d7e162f9091d?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Running Man (2026)",
-      "meta": "Viu · #4 trending in Malaysia",
-      "image": "https://prod-images.viu.com/617743966/78ea26f138eae0e1eb0dfd72d07efad90216f581?im=Resize,width=1280",
+      "title": "Wali Dalam Tangisan",
+      "meta": "Viu · #3 trending in Malaysia",
+      "image": "https://prod-images.viu.com/3728650868/d4a3251afb48290b3cd150bed36a658eb3700305?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Abang Imam Minah Skuter",
-      "meta": "Viu · #5 trending in Malaysia",
-      "image": "https://prod-images.viu.com/2206944558/4577d4a7bf78e18641458f2f62e45c6738b52b92?im=Resize,width=1280",
+      "title": "Good Partner 2",
+      "meta": "Viu · #6 trending in Malaysia",
+      "image": "https://prod-images.viu.com/1526870793/f9053745d62e4cdac6437656f29d1839ca1d72d9?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "The Hidden Hand (Dia Perempuan Sialan)",
-      "meta": "Viu · #7 trending in Malaysia",
-      "image": "https://prod-images.viu.com/4112872894/70072b138b2c583b98355e629c9f9fe44ca476f3?im=Resize,width=1280",
+      "title": "Seadanya Kita",
+      "meta": "Viu · #9 trending in Malaysia",
+      "image": "https://prod-images.viu.com/2527637183/deb85e2e177f30142420afa5c6f5356402f292b8?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Oh! My Guard",
-      "meta": "Viu · #10 trending in Malaysia",
-      "image": "https://prod-images.viu.com/1872234859/b0fc0fc13a8269ff3cda597a6e3ce0e61a2f0247?im=Resize,width=1280",
-      "source": "Trending in Malaysia"
+      "title": "The Rules Episode 7 Preview",
+      "meta": "Viu · Viu Original · New on Viu Scene",
+      "image": "https://www.viu.com/ott/viuscene/wp-content/uploads/2026/11/the-rules-episode-7-dear-den-counter-sunny-mart.jpeg",
+      "source": "New on Viu"
     }
   ]
 }
