@@ -97,34 +97,34 @@
   ],
   "com.tm.unifitv.tv": [
     {
-      "source": "Live soon",
-      "title": "Roshn Saudi League 26/27 - MD 14 Al Hilal vs Diriyah",
-      "meta": "SPOTV · Live · 1:25 AM – 3:30 AM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/75E45C13-621B-44EB-86F1-35C8C3DCB7E1/0-16x9.jpg?width=1280"
-    },
-    {
       "source": "On TV now",
-      "title": "FIRST LADY",
-      "meta": "TV3 · Now until 12:00 AM",
-      "image": "https://i.ytimg.com/vi/CQaZ4wggLH4/hqdefault.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "KHURAFAT",
-      "meta": "TV9 · Now until 12:00 AM",
-      "image": "https://i.ytimg.com/vi/GCKlCUDT86M/hq720.jpg"
+      "title": "MY #QURANTIME 2.0",
+      "meta": "TV9 · Now until 6:00 AM",
+      "image": "https://i.ytimg.com/vi/zRIgX3HhQR8/hq720.jpg"
     },
     {
       "source": "On TV now",
       "title": "World Dice Tour 4",
-      "meta": "tvN HD · Now until 12:25 AM",
+      "meta": "tvN HD · Now until 6:05 AM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/E81EA250-61A3-4778-9E6D-4648A2E391A1/0-16x9.jpg?width=1280"
     },
     {
       "source": "On TV now",
-      "title": "RAGNA CRIMSON",
-      "meta": "Animax · Now until 12:10 AM",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/146493-V7hmee4h79hd.jpg"
+      "title": "2026 LET: Andalucia Costa Del Sol Open De Espana - Day 3",
+      "meta": "SPOTV · Now until 6:30 AM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/75E45C13-621B-44EB-86F1-35C8C3DCB7E1/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "On TV now",
+      "title": "WTT Star Contender Muscat 2026 - Day 4 Session 2 Finals",
+      "meta": "SPOTV2 · Now until 7:35 AM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "On TV now",
+      "title": "Ferrari Challenge - Coppa Shell World Final Race",
+      "meta": "beIN SPORTS 1 · Now until 6:40 AM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/A0C43E09-6105-4CD5-9F44-390B57BCA1A5/0-16x9.jpg?width=1280"
     }
   ],
   "my.gov.rtm.tv": [
@@ -148,14 +148,14 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "Innovation Nation (Ulangan)",
-      "meta": "TV1 · Now until 12:00 AM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
+      "title": "Surah Al-Mulk (2026)",
+      "meta": "TV1 · Now until 6:02 AM",
+      "image": "https://i.ytimg.com/vi/cKxkpUdm1jk/hq720.jpg"
     },
     {
       "source": "On RTMKlik",
-      "title": "Cobra Kai S1-S4",
-      "meta": "TV2 · Now until 12:00 AM",
+      "title": "Stitched Love (Zhen Cang)",
+      "meta": "TV2 · Now until 6:00 AM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/907F5B90-0688-4EC2-ABEF-A69F7C842287/0-16x9.jpg?width=1280"
     }
   ],
