@@ -98,33 +98,33 @@
   "com.tm.unifitv.tv": [
     {
       "source": "On TV now",
-      "title": "KAPSUL SURAH (2018)",
-      "meta": "TV3 · Now until 5:00 AM",
-      "image": "https://i.ytimg.com/vi/iIm2LZVz0po/hqdefault.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "STREETS, THE",
-      "meta": "TV9 · Now until 5:00 AM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/01A5D01A-1DAE-4E0F-8003-0B570E9F474E/0-16x9.jpg?width=1280"
+      "title": "MY #QURANTIME 2.0",
+      "meta": "TV9 · Now until 6:00 AM",
+      "image": "https://i.ytimg.com/vi/zRIgX3HhQR8/hq720.jpg"
     },
     {
       "source": "On TV now",
       "title": "The Practical Guide to Love",
-      "meta": "tvN HD · Now until 4:55 AM",
+      "meta": "tvN HD · Now until 6:05 AM",
       "image": "https://static.tvmaze.com/uploads/images/original_untouched/612/1530078.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "WHY RAELIANA ENDED UP AT THE DUKE'S MANSION",
-      "meta": "Animax · Now until 5:10 AM",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/151847-S1pTlfRY2DqB.jpg"
     },
     {
       "source": "On TV now",
       "title": "2026 LET: Andalucia Costa Del Sol Open De Espana - Day 4",
       "meta": "SPOTV · Now until 6:30 AM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/75E45C13-621B-44EB-86F1-35C8C3DCB7E1/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "On TV now",
+      "title": "2026/27 Longines FEI Jumping World Cup - Western European League, Madrid (ESP)",
+      "meta": "SPOTV2 · Now until 8:30 AM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "On TV now",
+      "title": "LaLiga - Alaves vs Espanyol (L)",
+      "meta": "beIN SPORTS 1 · Now until 6:00 AM",
+      "image": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg"
     }
   ],
   "my.gov.rtm.tv": [
@@ -148,8 +148,8 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "Eksplorasi Halal (Ulangan)",
-      "meta": "TV1 · Now until 5:00 AM",
+      "title": "Surah Yassin (2023)",
+      "meta": "TV1 · Now until 6:02 AM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
