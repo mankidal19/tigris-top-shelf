@@ -97,10 +97,10 @@
   ],
   "com.tm.unifitv.tv": [
     {
-      "source": "On TV now",
-      "title": "A-League Men 26/27 MW 7 - Wellington Phoenix vs Adelaide United",
-      "meta": "SPOTV · Live · Now until 12:00 PM",
-      "image": "https://r2.thesportsdb.com/images/media/event/thumb/hkxavl1700302224.jpg"
+      "source": "Live soon",
+      "title": "A-League Men 26/27 MW 7 - Sydney FC vs Melbourne Victory",
+      "meta": "SPOTV · Live · 1:55 PM – 4:00 PM",
+      "image": "https://r2.thesportsdb.com/images/media/league/fanart/y7hb2f1547476364.jpg"
     },
     {
       "source": "Live soon",
@@ -110,21 +110,21 @@
     },
     {
       "source": "On TV now",
-      "title": "KAMPONG GATAL (KGG)",
-      "meta": "TV3 · Now until 11:32 AM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/AED0C736-D2D2-4E97-B2F6-4FF4A0ACE765/0-16x9.jpg?width=1280"
+      "title": "BY THE SEA",
+      "meta": "TV3 · Now until 12:30 PM",
+      "image": "https://i.ytimg.com/vi/bfPOE9VWopk/hq720.jpg"
     },
     {
       "source": "On TV now",
-      "title": "The Practical Guide to Love",
-      "meta": "tvN HD · Now until 11:35 AM",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/612/1530078.jpg"
+      "title": "MY #QURANTIME 2.0",
+      "meta": "TV9 · Now until 1:00 PM",
+      "image": "https://i.ytimg.com/vi/zRIgX3HhQR8/hq720.jpg"
     },
     {
       "source": "On TV now",
-      "title": "BLACK CLOVER",
-      "meta": "Animax · Now until 11:40 AM",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/97940-1URQdQ4U1a0b.jpg"
+      "title": "Sixth Sense: B-side",
+      "meta": "tvN HD · Now until 12:55 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/E81EA250-61A3-4778-9E6D-4648A2E391A1/0-16x9.jpg?width=1280"
     }
   ],
   "my.gov.rtm.tv": [
@@ -148,15 +148,15 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "Cuit Sikit Jangan Sentap 2026 (Ulangan)",
-      "meta": "TV1 · Now until 12:00 PM",
+      "title": "Tumit Tinggi 2026 (Ulangan)",
+      "meta": "TV1 · Now until 12:30 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
       "source": "On RTMKlik",
-      "title": "Australian Survivor (Titans Vs Rebels)",
-      "meta": "TV2 · Now until 11:55 AM",
-      "image": "https://i.ytimg.com/vi/Xdd-5gcNG38/hq720.jpg"
+      "title": "BERITA MANDARIN",
+      "meta": "TV2 · Now until 12:30 PM",
+      "image": "https://i.ytimg.com/vi/sb_pcLnAYGQ/hq720.jpg"
     }
   ],
   "com.vuclip.viu.tv": [
