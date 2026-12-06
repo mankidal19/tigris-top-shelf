@@ -98,32 +98,32 @@
   "com.tm.unifitv.tv": [
     {
       "source": "Live soon",
-      "title": "A-League Men 26/27 MW 7 - Sydney FC vs Melbourne Victory",
-      "meta": "SPOTV · Live · 1:55 PM – 4:00 PM",
-      "image": "https://r2.thesportsdb.com/images/media/league/fanart/y7hb2f1547476364.jpg"
-    },
-    {
-      "source": "Live soon",
-      "title": "2026 FIM ARRC: Rd 6 Buriram, Thailand - Race 2",
-      "meta": "SPOTV2 · Live · 1:30 PM – 6:30 PM",
+      "title": "2026/27 Longines FEI Jumping World Cup - Western European League, A Coruna (ESP)",
+      "meta": "SPOTV2 · Live · 11:15 PM – 2:15 AM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.jpg?width=1280"
     },
     {
-      "source": "On TV now",
-      "title": "BY THE SEA",
-      "meta": "TV3 · Now until 12:30 PM",
-      "image": "https://i.ytimg.com/vi/bfPOE9VWopk/hq720.jpg"
+      "source": "Live soon",
+      "title": "LaLiga 2026/2026 - Villarreal vs Getafe",
+      "meta": "beIN SPORTS 4 · Live · 9:00 PM – 11:00 PM",
+      "image": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg"
     },
     {
       "source": "On TV now",
-      "title": "MY #QURANTIME 2.0",
-      "meta": "TV9 · Now until 1:00 PM",
-      "image": "https://i.ytimg.com/vi/zRIgX3HhQR8/hq720.jpg"
+      "title": "BULETIN UTAMA (2026/2027)",
+      "meta": "TV3 · Now until 9:00 PM",
+      "image": "https://i.ytimg.com/vi/c-d2zAoku6E/hq720.jpg"
     },
     {
       "source": "On TV now",
-      "title": "Sixth Sense: B-side",
-      "meta": "tvN HD · Now until 12:55 PM",
+      "title": "NASI LEMAK KOPI O 2026/2027",
+      "meta": "TV9 · Now until 8:40 PM",
+      "image": "https://i.ytimg.com/vi/AAZCTAWIG6g/hq720.jpg"
+    },
+    {
+      "source": "On TV now",
+      "title": "GBRB: Joy Pops Laugh Pops",
+      "meta": "tvN HD · Now until 9:20 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/E81EA250-61A3-4778-9E6D-4648A2E391A1/0-16x9.jpg?width=1280"
     }
   ],
@@ -148,15 +148,15 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "Tumit Tinggi 2026 (Ulangan)",
-      "meta": "TV1 · Now until 12:30 PM",
+      "title": "BERITA INGGERIS (MALAYSIA TONIGHT)",
+      "meta": "TV1 · Now until 9:00 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
       "source": "On RTMKlik",
-      "title": "BERITA MANDARIN",
-      "meta": "TV2 · Now until 12:30 PM",
-      "image": "https://i.ytimg.com/vi/sb_pcLnAYGQ/hq720.jpg"
+      "title": "Gotham II",
+      "meta": "TV2 · Now until 9:00 PM",
+      "image": "https://i.ytimg.com/vi/-oI23RLGxvM/hq720.jpg"
     }
   ],
   "com.vuclip.viu.tv": [

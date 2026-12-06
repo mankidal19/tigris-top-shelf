@@ -769,7 +769,7 @@
  },
  "about|series|chef my fridge": {
   "url": "",
-  "at": "2026-11-30"
+  "at": "2026-12-06"
  },
  "about|series|chelsea 2 1 crystal palace": {
   "url": "",
@@ -862,6 +862,10 @@
  "about|series|from bestie s first meeting to music shows": {
   "url": "",
   "at": "2026-11-10"
+ },
+ "about|series|gbrb joy pops laugh pops": {
+  "url": "Comedy Adventure Food",
+  "at": "2026-12-06"
  },
  "about|series|good partner": {
   "url": "Comedy Legal  Facing her own divorce, seasoned divorce lawyer Cha Eun Kyung has grown jaded with the concept of Justice, instead opting for the path with the most monetary gain. This changes after she begins working with passionate rookie lawyer Han Yoo Ri, who believes in helping people regardless of the money.",
@@ -1541,7 +1545,7 @@
  },
  "series|chef my fridge": {
   "url": null,
-  "at": "2026-11-30"
+  "at": "2026-12-06"
  },
  "series|coroner": {
   "url": "https://static.tvmaze.com/uploads/images/original_untouched/179/448552.jpg",
@@ -1601,7 +1605,7 @@
  },
  "series|gbrb joy pops laugh pops": {
   "url": null,
-  "at": "2026-11-28"
+  "at": "2026-12-06"
  },
  "series|hide": {
   "url": null,
@@ -1778,6 +1782,10 @@
  "sports|2026 27 alms 4 hours of le castellet race 2": {
   "url": null,
   "at": "2026-11-27"
+ },
+ "sports|2026 27 longines fei jumping world cup western european league a coruna esp": {
+  "url": null,
+  "at": "2026-12-06"
  },
  "sports|2026 27 longines fei jumping world cup western european league madrid esp": {
   "url": null,
@@ -2435,6 +2443,10 @@
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/uststt1422059550.jpg",
   "at": "2026-11-21"
  },
+ "sports|bundesliga 2 wolfsburg vs magdeburg l": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/uststt1422059550.jpg",
+  "at": "2026-12-06"
+ },
  "sports|bundesliga 2026 2027 mainz vs fc union": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/uststt1422059550.jpg",
   "at": "2026-11-28"
@@ -2783,6 +2795,10 @@
   "url": null,
   "at": "2026-12-06"
  },
+ "sports|grand prix sunday formula 1 etihad airways abu dhabi grand prix 2026 l": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/hreocd1620552411.jpg",
+  "at": "2026-12-06"
+ },
  "sports|grand prix sunday formula 1 heineken las vegas grand prix 2026 l": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/hreocd1620552411.jpg",
   "at": "2026-11-22"
@@ -2806,6 +2822,10 @@
  "sports|horse racing breeders cup 2026 day 2": {
   "url": null,
   "at": "2026-11-09"
+ },
+ "sports|hsbc svns series 7th place play off cape town day 2 men l": {
+  "url": null,
+  "at": "2026-12-06"
  },
  "sports|hsbc svns series 7th place play off dubai day 2 women l": {
   "url": null,
@@ -2906,6 +2926,10 @@
  "sports|laliga 2 tenerife vs mallorca l": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
   "at": "2026-11-21"
+ },
+ "sports|laliga 2026 2026 villarreal vs getafe": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
+  "at": "2026-12-06"
  },
  "sports|laliga 2026 2027 real sociedad vs rayo vallecano": {
   "url": "https://r2.thesportsdb.com/images/media/event/thumb/ac9ido1784904574.jpg",
@@ -3467,6 +3491,10 @@
   "url": null,
   "at": "2026-12-03"
  },
+ "sports|roshn saudi league 26 27 md 14 al nassr vs al qadsiah": {
+  "url": null,
+  "at": "2026-12-06"
+ },
  "sports|roshn saudi league 26 27 md 9 al ahli vs al nassr": {
   "url": null,
   "at": "2026-11-25"
@@ -4013,7 +4041,7 @@
  },
  "youtube|tv1|berita inggeris malaysia tonight": {
   "url": null,
-  "at": "2026-11-29"
+  "at": "2026-12-06"
  },
  "youtube|tv1|berita pagi": {
   "url": null,
@@ -4359,6 +4387,10 @@
   "url": "https://i.ytimg.com/vi/PvXGunhoMv8/hqdefault.jpg",
   "at": "2026-11-07"
  },
+ "youtube|tv2|gotham ii": {
+  "url": "https://i.ytimg.com/vi/-oI23RLGxvM/hq720.jpg",
+  "at": "2026-12-06"
+ },
  "youtube|tv2|her hope": {
   "url": null,
   "at": "2026-11-30"
@@ -4566,6 +4598,10 @@
  "youtube|tv3|buletin pagi 2026 2027": {
   "url": "https://i.ytimg.com/vi/3l91Yo2n5fk/hq720.jpg",
   "at": "2026-11-07"
+ },
+ "youtube|tv3|buletin utama 2026 2027": {
+  "url": "https://i.ytimg.com/vi/c-d2zAoku6E/hq720.jpg",
+  "at": "2026-12-06"
  },
  "youtube|tv3|by the sea": {
   "url": "https://i.ytimg.com/vi/bfPOE9VWopk/hq720.jpg",
