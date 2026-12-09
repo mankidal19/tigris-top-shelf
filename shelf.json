@@ -97,10 +97,16 @@
   ],
   "com.tm.unifitv.tv": [
     {
+      "source": "Live soon",
+      "title": "WTT Finals Hong Kong 2026 - Day 1 Session 2",
+      "meta": "SPOTV2 · Live · 6:00 PM – 8:30 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.jpg?width=1280"
+    },
+    {
       "source": "On TV now",
-      "title": "DOA YANG TERLINDUNG",
-      "meta": "TV3 · Now until 3:00 PM",
-      "image": "https://i.ytimg.com/vi/Is0MvULYTYc/hq720.jpg"
+      "title": "ISKANDAR CHEMPAKA",
+      "meta": "TV3 · Now until 4:00 PM",
+      "image": "https://i.ytimg.com/vi/tiaEvtY37GI/hq720.jpg"
     },
     {
       "source": "On TV now",
@@ -116,15 +122,9 @@
     },
     {
       "source": "On TV now",
-      "title": "OSHI NO KO",
-      "meta": "Animax · Now until 3:10 PM",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/150672-ISwoA0eS722H.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "2026/27 ALM Mini Match MW 7 - Wellington Phoenix vs Adelaide United",
-      "meta": "SPOTV · Now until 3:00 PM",
-      "image": "https://r2.thesportsdb.com/images/media/event/thumb/hkxavl1700302224.jpg"
+      "title": "BLACK CLOVER",
+      "meta": "Animax · Now until 3:40 PM",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/97940-1URQdQ4U1a0b.jpg"
     }
   ],
   "my.gov.rtm.tv": [
@@ -148,14 +148,14 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "Randau Ari Tok",
-      "meta": "TV1 · Now until 3:00 PM",
-      "image": "https://i.ytimg.com/vi/bmL-KFKfCgs/hq720.jpg"
+      "title": "Cuit Sikit Jangan Sentap 2026 (Ulangan)",
+      "meta": "TV1 · Now until 4:00 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
       "source": "On RTMKlik",
-      "title": "You Are My Heartbeat",
-      "meta": "TV2 · Now until 3:00 PM",
+      "title": "En Veettin Isai",
+      "meta": "TV2 · Now until 5:00 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/907F5B90-0688-4EC2-ABEF-A69F7C842287/0-16x9.jpg?width=1280"
     }
   ],
