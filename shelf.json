@@ -98,33 +98,33 @@
   "com.tm.unifitv.tv": [
     {
       "source": "On TV now",
-      "title": "FIRST LADY",
-      "meta": "TV3 · Now until 12:00 AM",
-      "image": "https://i.ytimg.com/vi/CQaZ4wggLH4/hqdefault.jpg"
+      "title": "WTT Finals Hong Kong 2026 - Day 3 Session 1",
+      "meta": "SPOTV2 · Live · Now until 3:00 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "Live soon",
+      "title": "2026 Rolex Grand Slam, Switzerland - Prix UBS",
+      "meta": "SPOTV · Live · 3:30 PM – 5:30 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/75E45C13-621B-44EB-86F1-35C8C3DCB7E1/0-16x9.jpg?width=1280"
     },
     {
       "source": "On TV now",
-      "title": "SCARLET HEART",
-      "meta": "TV9 · Now until 11:30 PM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/01A5D01A-1DAE-4E0F-8003-0B570E9F474E/0-16x9.jpg?width=1280"
+      "title": "MY #QURANTIME 2.0",
+      "meta": "TV9 · Now until 1:00 PM",
+      "image": "https://i.ytimg.com/vi/zRIgX3HhQR8/hq720.jpg"
     },
     {
       "source": "On TV now",
-      "title": "World Dice Tour 4",
-      "meta": "tvN HD · Now until 12:45 AM",
+      "title": "The Ordinary Jackpot",
+      "meta": "tvN HD · Now until 1:20 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/E81EA250-61A3-4778-9E6D-4648A2E391A1/0-16x9.jpg?width=1280"
     },
     {
       "source": "On TV now",
       "title": "WIND BREAKER",
-      "meta": "Animax · Now until 11:40 PM",
+      "meta": "Animax · Now until 1:10 PM",
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/163270-fcjrqp3iKWdb.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "A-League Men 26/27 MW 7 - Wellington Phoenix vs Adelaide United",
-      "meta": "SPOTV · Now until 1:00 AM",
-      "image": "https://r2.thesportsdb.com/images/media/event/thumb/hkxavl1700302224.jpg"
     }
   ],
   "my.gov.rtm.tv": [
@@ -148,15 +148,15 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "Skuad JPJ 2.0",
-      "meta": "TV1 · Now until 11:30 PM",
+      "title": "Lisanul Haq 2026 (Ulangan)",
+      "meta": "TV1 · Now until 1:00 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
       "source": "On RTMKlik",
-      "title": "Cobra Kai S1-S4",
-      "meta": "TV2 · Now until 12:00 AM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/907F5B90-0688-4EC2-ABEF-A69F7C842287/0-16x9.jpg?width=1280"
+      "title": "WORLD TODAY",
+      "meta": "TV2 · Now until 1:00 PM",
+      "image": "https://i.ytimg.com/vi/WwAYE0TSM2c/hq720.jpg"
     }
   ],
   "com.vuclip.viu.tv": [
