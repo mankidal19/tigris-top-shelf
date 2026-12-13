@@ -753,7 +753,7 @@
  },
  "about|series|europe outside your tent romantic italy": {
   "url": "",
-  "at": "2026-12-10"
+  "at": "2026-12-13"
  },
  "about|series|eurovision song contest asia 2026 livestream": {
   "url": "",
@@ -1021,7 +1021,7 @@
  },
  "about|series|rainmaker the": {
   "url": "",
-  "at": "2026-12-05"
+  "at": "2026-12-13"
  },
  "about|series|real madrid vs psv": {
   "url": "",
@@ -1437,7 +1437,7 @@
  },
  "series|europe outside your tent romantic italy": {
   "url": null,
-  "at": "2026-12-10"
+  "at": "2026-12-13"
  },
  "series|fbi international": {
   "url": "https://static.tvmaze.com/uploads/images/original_untouched/358/897008.jpg",
@@ -1529,7 +1529,7 @@
  },
  "series|rainmaker the": {
   "url": null,
-  "at": "2026-12-05"
+  "at": "2026-12-13"
  },
  "series|salish s 12 games of christmas": {
   "url": null,
@@ -1678,6 +1678,10 @@
  "sports|2026 27 paddy power world darts championship day 2 session 2 last 128": {
   "url": null,
   "at": "2026-12-12"
+ },
+ "sports|2026 27 paddy power world darts championship day 3 session 2 last 128": {
+  "url": null,
+  "at": "2026-12-13"
  },
  "sports|2026 dubai t100 elite men s women s race": {
   "url": null,
@@ -2339,6 +2343,10 @@
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/uststt1422059550.jpg",
   "at": "2026-11-22"
  },
+ "sports|bundesliga werder bremen vs leverkusen l": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/uststt1422059550.jpg",
+  "at": "2026-12-13"
+ },
  "sports|bundesliga werder bremen vs monchengladbach l": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/uststt1422059550.jpg",
   "at": "2026-11-27"
@@ -2855,6 +2863,10 @@
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
   "at": "2026-11-21"
  },
+ "sports|laliga real madrid vs osasuna l": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
+  "at": "2026-12-13"
+ },
  "sports|laliga real sociedad vs sevilla l": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
   "at": "2026-11-29"
@@ -3059,6 +3071,10 @@
   "url": null,
   "at": "2026-11-14"
  },
+ "sports|premier padel germany p2 day 6 final women": {
+  "url": null,
+  "at": "2026-12-13"
+ },
  "sports|premier padel highlights germany p2": {
   "url": null,
   "at": "2026-12-02"
@@ -3238,6 +3254,10 @@
  "sports|roshn saudi league 26 27 md 15 al ittihad vs al ahli": {
   "url": null,
   "at": "2026-12-12"
+ },
+ "sports|roshn saudi league 26 27 md 15 al nassr vs al shabab": {
+  "url": null,
+  "at": "2026-12-13"
  },
  "sports|roshn saudi league 26 27 md 9 al ahli vs al nassr": {
   "url": null,
@@ -3931,6 +3951,10 @@
   "url": "https://i.ytimg.com/vi/xS1Yl45TjhQ/hqdefault.jpg",
   "at": "2026-11-27"
  },
+ "youtube|tv1|misi adeera ulangan": {
+  "url": null,
+  "at": "2026-12-13"
+ },
  "youtube|tv1|panorama 2025 ulangan": {
   "url": null,
   "at": "2026-11-28"
@@ -4142,6 +4166,10 @@
  "youtube|tv2|lara": {
   "url": "https://i.ytimg.com/vi/Q6ji5MzyBZo/hq720.jpg",
   "at": "2026-11-22"
+ },
+ "youtube|tv2|lara 2009": {
+  "url": "https://i.ytimg.com/vi/gwyFV95Cc8c/hqdefault.jpg",
+  "at": "2026-12-13"
  },
  "youtube|tv2|live it up": {
   "url": null,
@@ -4427,6 +4455,10 @@
   "url": "https://i.ytimg.com/vi/fXq9q_Qy8YE/hq720.jpg",
   "at": "2026-12-06"
  },
+ "youtube|tv3|reset jalan kedua": {
+  "url": "https://i.ytimg.com/vi/swPRPVB_seQ/hq720.jpg",
+  "at": "2026-12-13"
+ },
  "youtube|tv3|rindu kasih 2": {
   "url": "https://i.ytimg.com/vi/r_ULN7KU3zQ/hq720.jpg",
   "at": "2026-11-16"
@@ -4585,7 +4617,7 @@
  },
  "youtube|tv9|kool 101 tv9 2026": {
   "url": null,
-  "at": "2026-12-04"
+  "at": "2026-12-13"
  },
  "youtube|tv9|mantera anjasmoro": {
   "url": "https://i.ytimg.com/vi/NmjZbb_jSqM/hqdefault.jpg",
