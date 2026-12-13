@@ -79,10 +79,6 @@
   "url": "",
   "at": "2026-11-30"
  },
- "about|anime|bestie": {
-  "url": "",
-  "at": "2026-11-13"
- },
  "about|anime|bestie love options": {
   "url": "",
   "at": "2026-11-26"
@@ -147,10 +143,6 @@
   "url": "",
   "at": "2026-12-09"
  },
- "about|anime|eurovision song contest asia 2026": {
-  "url": "",
-  "at": "2026-11-13"
- },
  "about|anime|eurovision song contest asia 2026 livestream": {
   "url": "",
   "at": "2026-11-14"
@@ -198,10 +190,6 @@
  "about|anime|i played gta vi at 60 fps": {
   "url": "",
   "at": "2026-11-23"
- },
- "about|anime|i tested 42 years of phones": {
-  "url": "",
-  "at": "2026-11-13"
  },
  "about|anime|idols reaction to i o i": {
   "url": "",
@@ -266,10 +254,6 @@
  "about|anime|little caliphs medini grand ihtifal mini concert 2026": {
   "url": "",
   "at": "2026-11-22"
- },
- "about|anime|lovesick": {
-  "url": "",
-  "at": "2026-11-13"
  },
  "about|anime|lovesick sbs inkigayo 261122": {
   "url": "",
@@ -418,10 +402,6 @@
  "about|anime|taeyeon unspecial live clip": {
   "url": "",
   "at": "2026-12-12"
- },
- "about|anime|team australia vs team japan full game": {
-  "url": "",
-  "at": "2026-11-13"
  },
  "about|anime|team brazil vs team mexico full game": {
   "url": "",
@@ -663,10 +643,6 @@
   "url": "",
   "at": "2026-11-30"
  },
- "about|series|bestie": {
-  "url": "",
-  "at": "2026-11-13"
- },
  "about|series|bestie love options": {
   "url": "",
   "at": "2026-11-26"
@@ -771,10 +747,6 @@
   "url": "",
   "at": "2026-12-10"
  },
- "about|series|eurovision song contest asia 2026": {
-  "url": "",
-  "at": "2026-11-13"
- },
  "about|series|eurovision song contest asia 2026 livestream": {
   "url": "",
   "at": "2026-11-14"
@@ -851,10 +823,6 @@
   "url": "",
   "at": "2026-11-23"
  },
- "about|series|i tested 42 years of phones": {
-  "url": "",
-  "at": "2026-11-13"
- },
  "about|series|idols reaction to i o i": {
   "url": "",
   "at": "2026-11-16"
@@ -926,10 +894,6 @@
  "about|series|little caliphs medini grand ihtifal mini concert 2026": {
   "url": "",
   "at": "2026-11-22"
- },
- "about|series|lovesick": {
-  "url": "",
-  "at": "2026-11-13"
  },
  "about|series|lovesick sbs inkigayo 261122": {
   "url": "",
@@ -1158,10 +1122,6 @@
  "about|series|taxi driver 3": {
   "url": "",
   "at": "2026-11-20"
- },
- "about|series|team australia vs team japan full game": {
-  "url": "",
-  "at": "2026-11-13"
  },
  "about|series|team brazil vs team mexico full game": {
   "url": "",
@@ -1474,10 +1434,6 @@
  "series|fool night": {
   "url": "https://static.tvmaze.com/uploads/images/original_untouched/629/1574764.jpg",
   "at": "2026-12-08"
- },
- "series|francesca next door": {
-  "url": null,
-  "at": "2026-11-13"
  },
  "series|from": {
   "url": "https://static.tvmaze.com/uploads/images/original_untouched/443/1109435.jpg",
@@ -1851,10 +1807,6 @@
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/vvwuxq1432213976.jpg",
   "at": "2026-11-24"
  },
- "sports|2026 motogp rd 20 qatar airways grand prix of qatar highlights": {
-  "url": "https://r2.thesportsdb.com/images/media/league/fanart/vvwuxq1432213976.jpg",
-  "at": "2026-11-13"
- },
  "sports|2026 motogp rd 21 repsol grand prix of portugal practice": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/vvwuxq1432213976.jpg",
   "at": "2026-11-20"
@@ -1963,6 +1915,10 @@
   "url": null,
   "at": "2026-12-07"
  },
+ "sports|2026 supercars bp adelaide grand final highlights 1": {
+  "url": null,
+  "at": "2026-12-13"
+ },
  "sports|2026 supercars bp adelaide grand final race 35": {
   "url": null,
   "at": "2026-11-27"
@@ -1974,10 +1930,6 @@
  "sports|2026 supercars bp adelaide grand final race 37": {
   "url": null,
   "at": "2026-12-10"
- },
- "sports|2026 supercars penrite oil sandown 500 race 34": {
-  "url": null,
-  "at": "2026-11-13"
  },
  "sports|2026 the asian tournament iloilo game 17 qf rd 1": {
   "url": null,
@@ -1994,10 +1946,6 @@
  "sports|2026 the asian tournament iloilo game 20 qf rd 2": {
   "url": null,
   "at": "2026-11-14"
- },
- "sports|2026 the asian tournament iloilo game 21 qf rd 2": {
-  "url": null,
-  "at": "2026-11-13"
  },
  "sports|2026 the asian tournament iloilo game 22 semi finals": {
   "url": null,
@@ -2115,10 +2063,6 @@
   "url": null,
   "at": "2026-11-14"
  },
- "sports|afcon qualifiers benin vs central african republic": {
-  "url": null,
-  "at": "2026-11-13"
- },
  "sports|afcon qualifiers cameroon vs namibia": {
   "url": null,
   "at": "2026-11-17"
@@ -2126,14 +2070,6 @@
  "sports|afcon qualifiers cape verde vs liberia": {
   "url": null,
   "at": "2026-11-14"
- },
- "sports|afcon qualifiers comoros vs congo l": {
-  "url": null,
-  "at": "2026-11-13"
- },
- "sports|afcon qualifiers egypt vs malawi l": {
-  "url": null,
-  "at": "2026-11-13"
  },
  "sports|afcon qualifiers gabon vs lesotho": {
   "url": null,
@@ -2167,10 +2103,6 @@
   "url": null,
   "at": "2026-11-14"
  },
- "sports|afcon qualifiers morocco vs niger l": {
-  "url": null,
-  "at": "2026-11-13"
- },
  "sports|afcon qualifiers mozambique vs ethiopia": {
   "url": null,
   "at": "2026-11-14"
@@ -2202,10 +2134,6 @@
  "sports|afcon qualifiers uganda vs botswana l": {
   "url": null,
   "at": "2026-11-14"
- },
- "sports|afcon qualifiers zambia vs burundi l": {
-  "url": null,
-  "at": "2026-11-13"
  },
  "sports|ao asia pacific wildcard play off men s single s final l": {
   "url": null,
@@ -2363,6 +2291,10 @@
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/uststt1422059550.jpg",
   "at": "2026-11-22"
  },
+ "sports|bundesliga paderborn vs elversberg": {
+  "url": "https://r2.thesportsdb.com/images/media/event/thumb/79uz1s1783076779.jpg",
+  "at": "2026-12-13"
+ },
  "sports|bundesliga paderborn vs schalke": {
   "url": "https://r2.thesportsdb.com/images/media/event/thumb/khwb3g1783076772.jpg",
   "at": "2026-11-29"
@@ -2507,6 +2439,10 @@
   "url": null,
   "at": "2026-11-20"
  },
+ "sports|fia awards award ceremony": {
+  "url": null,
+  "at": "2026-12-13"
+ },
  "sports|fia formula 2 championship feature race lusail qatar": {
   "url": null,
   "at": "2026-12-01"
@@ -2607,10 +2543,6 @@
   "url": null,
   "at": "2026-11-28"
  },
- "sports|formula 4 mugello race 1": {
-  "url": null,
-  "at": "2026-11-13"
- },
  "sports|games of the future documentary": {
   "url": null,
   "at": "2026-11-26"
@@ -2695,10 +2627,6 @@
   "url": null,
   "at": "2026-12-02"
  },
- "sports|la vuelta stage 20 la calahorra collado del alguacil": {
-  "url": null,
-  "at": "2026-11-13"
- },
  "sports|la vuelta stage 21 carrefour granada granada": {
   "url": null,
   "at": "2026-11-23"
@@ -2722,10 +2650,6 @@
  "sports|laliga 2 leganes vs burgos": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
   "at": "2026-11-16"
- },
- "sports|laliga 2 leganes vs burgos l": {
-  "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
-  "at": "2026-11-13"
  },
  "sports|laliga 2 leganes vs sabadell": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
@@ -2907,10 +2831,6 @@
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
   "at": "2026-11-21"
  },
- "sports|laliga real sociedad vs rayo vallecano": {
-  "url": "https://r2.thesportsdb.com/images/media/event/thumb/ac9ido1784904574.jpg",
-  "at": "2026-11-13"
- },
  "sports|laliga real sociedad vs sevilla l": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
   "at": "2026-11-29"
@@ -3067,10 +2987,6 @@
   "url": null,
   "at": "2026-11-27"
  },
- "sports|one weekly episode number 46": {
-  "url": null,
-  "at": "2026-11-13"
- },
  "sports|one weekly episode number 47": {
   "url": null,
   "at": "2026-11-19"
@@ -3082,10 +2998,6 @@
  "sports|premier padel barcelona finals day 2 qf 1 l": {
   "url": null,
   "at": "2026-12-11"
- },
- "sports|premier padel dubai p1 day 4 qf match 3 l": {
-  "url": null,
-  "at": "2026-11-13"
  },
  "sports|premier padel dubai p1 day 4 qf match 5": {
   "url": null,
@@ -3114,10 +3026,6 @@
  "sports|premier padel dubai p1 finals": {
   "url": null,
   "at": "2026-11-14"
- },
- "sports|premier padel dubai p1 qf evening": {
-  "url": null,
-  "at": "2026-11-13"
  },
  "sports|premier padel highlights germany p2": {
   "url": null,
@@ -3251,17 +3159,9 @@
   "url": null,
   "at": "2026-12-11"
  },
- "sports|premier padel pretoria p1 day 5 qf match 7": {
-  "url": null,
-  "at": "2026-11-13"
- },
  "sports|psg tv nice vs psg": {
   "url": null,
   "at": "2026-11-24"
- },
- "sports|psg tv psg vs troyes": {
-  "url": null,
-  "at": "2026-11-13"
  },
  "sports|psg tv toulouse vs psg": {
   "url": null,
@@ -3362,6 +3262,10 @@
  "sports|super lig besiktas vs galatasaray": {
   "url": null,
   "at": "2026-12-01"
+ },
+ "sports|super lig eyupspor vs galatasaray": {
+  "url": null,
+  "at": "2026-12-13"
  },
  "sports|super lig fenerbahce vs erzurumspor": {
   "url": null,
@@ -3595,10 +3499,6 @@
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/r4805d1784729827.jpg",
   "at": "2026-11-19"
  },
- "sports|uefa women s champions league barcelona vs arsenal md4": {
-  "url": "https://r2.thesportsdb.com/images/media/league/fanart/r4805d1784729827.jpg",
-  "at": "2026-11-13"
- },
  "sports|uefa women s champions league barcelona vs servette md5": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/r4805d1784729827.jpg",
   "at": "2026-11-20"
@@ -3735,14 +3635,6 @@
   "url": null,
   "at": "2026-11-30"
  },
- "sports|wtt champions frankfurt 2026 day 4 session 2": {
-  "url": null,
-  "at": "2026-11-13"
- },
- "sports|wtt champions frankfurt 2026 day 5 session 1": {
-  "url": null,
-  "at": "2026-11-13"
- },
  "sports|wtt champions frankfurt 2026 day 5 session 2": {
   "url": null,
   "at": "2026-11-14"
@@ -3778,6 +3670,10 @@
  "sports|wtt finals hong kong 2026 day 4 session 2": {
   "url": null,
   "at": "2026-12-12"
+ },
+ "sports|wtt finals hong kong 2026 day 5 session 1": {
+  "url": null,
+  "at": "2026-12-13"
  },
  "sports|wtt star contender muscat 2026 day 1 session 1": {
   "url": null,
@@ -3869,7 +3765,7 @@
  },
  "youtube|tv1|dapur berasap artis sempoi ulangan": {
   "url": null,
-  "at": "2026-11-22"
+  "at": "2026-12-13"
  },
  "youtube|tv1|deep water salvage": {
   "url": null,
@@ -3882,10 +3778,6 @@
  "youtube|tv1|digital massa ulangan": {
   "url": null,
   "at": "2026-12-08"
- },
- "youtube|tv1|dimensi legenda ulangan": {
-  "url": null,
-  "at": "2026-11-13"
  },
  "youtube|tv1|doa fatihah": {
   "url": null,
@@ -4187,10 +4079,6 @@
   "url": null,
   "at": "2026-12-07"
  },
- "youtube|tv2|hotel transylvania transformania": {
-  "url": "https://i.ytimg.com/vi/V4ucbKbUBqw/hq720.jpg",
-  "at": "2026-11-13"
- },
  "youtube|tv2|jangan ambil anak aku": {
   "url": "https://i.ytimg.com/vi/vw43FEeznOg/hqdefault.jpg",
   "at": "2026-12-04"
@@ -4254,10 +4142,6 @@
  "youtube|tv2|past life present love": {
   "url": "https://i.ytimg.com/vi/bd86ceGg9MM/hq720.jpg",
   "at": "2026-11-24"
- },
- "youtube|tv2|penama kedua": {
-  "url": null,
-  "at": "2026-11-13"
  },
  "youtube|tv2|planet saga": {
   "url": "https://i.ytimg.com/vi/Ko1TdTfEz74/hq720.jpg",
@@ -4461,7 +4345,7 @@
  },
  "youtube|tv3|melodi jul dec 2026": {
   "url": null,
-  "at": "2026-11-26"
+  "at": "2026-12-13"
  },
  "youtube|tv3|misteri wan peah": {
   "url": "https://i.ytimg.com/vi/V7qAZ30rlxk/hq720.jpg",
@@ -4606,10 +4490,6 @@
  "youtube|tv9|harith fayyadh": {
   "url": "https://i.ytimg.com/vi/4yPzZRrUpDY/hq720.jpg",
   "at": "2026-12-01"
- },
- "youtube|tv9|jet lag": {
-  "url": "https://i.ytimg.com/vi/ZlLqV0t5TwE/hqdefault.jpg",
-  "at": "2026-11-13"
  },
  "youtube|tv9|jika fattah": {
   "url": "https://i.ytimg.com/vi/vW6DkHUl8gU/hq720.jpg",
@@ -4891,10 +4771,6 @@
   "url": "Entertainment",
   "at": "2026-11-23"
  },
- "ytcat|G-97tFKwPAM": {
-  "url": "Entertainment",
-  "at": "2026-11-13"
- },
  "ytcat|Gf1AXEbhacc": {
   "url": "Sports",
   "at": "2026-12-09"
@@ -4903,14 +4779,6 @@
   "url": "Autos & Vehicles",
   "at": "2026-11-25"
  },
- "ytcat|H0APpAfBnpM": {
-  "url": "Entertainment",
-  "at": "2026-11-13"
- },
- "ytcat|HJ4oF-mNij4": {
-  "url": "Music",
-  "at": "2026-11-13"
- },
  "ytcat|HM4pCw4nrFY": {
   "url": "Science & Technology",
   "at": "2026-12-09"
@@ -4918,10 +4786,6 @@
  "ytcat|I5nGSDF04Ts": {
   "url": "Science & Technology",
   "at": "2026-12-04"
- },
- "ytcat|InaRJ8kI8qE": {
-  "url": "Music",
-  "at": "2026-11-13"
  },
  "ytcat|Ip5EiqbuBpE": {
   "url": "Science & Technology",
@@ -5083,10 +4947,6 @@
   "url": "Music",
   "at": "2026-12-07"
  },
- "ytcat|Rg--jApqbPE": {
-  "url": "Sports",
-  "at": "2026-11-13"
- },
  "ytcat|S052LCEcXIY": {
   "url": "Science & Technology",
   "at": "2026-11-16"
@@ -5098,10 +4958,6 @@
  "ytcat|S5dTQf2y3iA": {
   "url": "Entertainment",
   "at": "2026-11-17"
- },
- "ytcat|SvMlIwTJdAg": {
-  "url": "Music",
-  "at": "2026-11-13"
  },
  "ytcat|SyLzrF7LeUY": {
   "url": "Science & Technology",
@@ -5279,10 +5135,6 @@
   "url": "Entertainment",
   "at": "2026-11-18"
  },
- "ytcat|cs1ChvoognU": {
-  "url": "Comedy",
-  "at": "2026-11-13"
- },
  "ytcat|cv5SBzCgX4M": {
   "url": "Science & Technology",
   "at": "2026-12-04"
@@ -5326,10 +5178,6 @@
  "ytcat|facbcD1b2B4": {
   "url": "Music",
   "at": "2026-11-30"
- },
- "ytcat|frJwF7GajtM": {
-  "url": "Music",
-  "at": "2026-11-13"
  },
  "ytcat|fzXpQcQItzY": {
   "url": "People & Blogs",
@@ -5558,10 +5406,6 @@
  "ytcat|wGbzuPMRGGU": {
   "url": "Gaming",
   "at": "2026-12-04"
- },
- "ytcat|wdOVimEW8tI": {
-  "url": "Film & Animation",
-  "at": "2026-11-13"
  },
  "ytcat|x7lDKHCOcMg": {
   "url": "Music",

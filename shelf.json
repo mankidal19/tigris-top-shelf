@@ -98,33 +98,33 @@
   "com.tm.unifitv.tv": [
     {
       "source": "On TV now",
-      "title": "TANYALAH USTAZ 2026 (SAT & SUN) : JAN - DEC",
-      "meta": "TV3 · Now until 8:00 AM",
+      "title": "WTT Finals Hong Kong 2026 - Day 5 Session 1",
+      "meta": "SPOTV2 · Live · Now until 2:30 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "On TV now",
+      "title": "MELODI (JUL-DEC 2026)",
+      "meta": "TV3 · Now until 1:30 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/AED0C736-D2D2-4E97-B2F6-4FF4A0ACE765/0-16x9.jpg?width=1280"
     },
     {
       "source": "On TV now",
-      "title": "TANYALAH USTAZ 2026 (SAT & SUN) : JAN - DEC",
-      "meta": "TV9 · Now until 8:30 AM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/01A5D01A-1DAE-4E0F-8003-0B570E9F474E/0-16x9.jpg?width=1280"
+      "title": "MY #QURANTIME 2.0",
+      "meta": "TV9 · Now until 1:00 PM",
+      "image": "https://i.ytimg.com/vi/zRIgX3HhQR8/hq720.jpg"
     },
     {
       "source": "On TV now",
-      "title": "World Dice Tour 4",
-      "meta": "tvN HD · Now until 8:45 AM",
+      "title": "The Great Escape: Urban Legends",
+      "meta": "tvN HD · Now until 2:05 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/E81EA250-61A3-4778-9E6D-4648A2E391A1/0-16x9.jpg?width=1280"
     },
     {
       "source": "On TV now",
-      "title": "TEASING MASTER TAKAGI-SAN",
-      "meta": "Animax · Now until 7:40 AM",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/99468-WdWcFGyIeunj.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "Roshn Saudi League 26/27 - MD 15 Al Ittihad vs Al Ahli",
-      "meta": "SPOTV · Now until 9:00 AM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/75E45C13-621B-44EB-86F1-35C8C3DCB7E1/0-16x9.jpg?width=1280"
+      "title": "WHY RAELIANA ENDED UP AT THE DUKE'S MANSION",
+      "meta": "Animax · Now until 1:10 PM",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/151847-S1pTlfRY2DqB.jpg"
     }
   ],
   "my.gov.rtm.tv": [
@@ -142,15 +142,15 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "BERITA PAGI",
-      "meta": "TV1 · Now until 7:44 AM",
+      "title": "Dapur Berasap Artis Sempoi (Ulangan)",
+      "meta": "TV1 · Now until 1:00 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
       "source": "On RTMKlik",
-      "title": "Planet Saga",
-      "meta": "TV2 · Now until 7:30 AM",
-      "image": "https://i.ytimg.com/vi/Ko1TdTfEz74/hq720.jpg"
+      "title": "WORLD TODAY",
+      "meta": "TV2 · Now until 1:00 PM",
+      "image": "https://i.ytimg.com/vi/WwAYE0TSM2c/hq720.jpg"
     }
   ],
   "com.vuclip.viu.tv": [
