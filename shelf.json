@@ -97,33 +97,33 @@
   ],
   "com.tm.unifitv.tv": [
     {
-      "source": "On TV now",
-      "title": "BEYBLADE X (GEN 4)",
-      "meta": "TV3 · Now until 11:30 AM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/AED0C736-D2D2-4E97-B2F6-4FF4A0ACE765/0-16x9.jpg?width=1280"
+      "source": "Live soon",
+      "title": "2026/27 Paddy Power World Darts Championship - Day 7 Session 1 Last 128",
+      "meta": "SPOTV2 · Live · 8:30 PM – 12:30 AM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.jpg?width=1280"
     },
     {
       "source": "On TV now",
-      "title": "NASI LEMAK KOPI O 2026/2027",
-      "meta": "TV9 · Now until 11:30 AM",
+      "title": "PEREMPUAN TIDAK TERNIKAH",
+      "meta": "TV3 · Now until 7:00 PM",
+      "image": "https://i.ytimg.com/vi/tEex87v5l9A/hq720.jpg"
+    },
+    {
+      "source": "On TV now",
+      "title": "SUPA STRIKAS (SEASON 4 - 6)",
+      "meta": "TV9 · Now until 7:00 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/01A5D01A-1DAE-4E0F-8003-0B570E9F474E/0-16x9.jpg?width=1280"
     },
     {
       "source": "On TV now",
-      "title": "The Ordinary Jackpot",
-      "meta": "tvN HD · Now until 12:05 PM",
+      "title": "The Great Escape: Urban Legends",
+      "meta": "tvN HD · Now until 7:50 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/E81EA250-61A3-4778-9E6D-4648A2E391A1/0-16x9.jpg?width=1280"
     },
     {
       "source": "On TV now",
-      "title": "BLACK CLOVER",
-      "meta": "Animax · Now until 11:40 AM",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/97940-1URQdQ4U1a0b.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "2026 FIA FR, GT & F4 World Cup, Macau - Highlights",
-      "meta": "SPOTV · Now until 11:35 AM",
+      "title": "2026 LET: Wistron Ladies Open - Day 4",
+      "meta": "SPOTV · Now until 9:00 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/75E45C13-621B-44EB-86F1-35C8C3DCB7E1/0-16x9.jpg?width=1280"
     }
   ],
@@ -142,15 +142,15 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "LANGSUNG DARI PARLIMEN",
-      "meta": "TV1 · Now until 12:05 PM",
-      "image": "https://i.ytimg.com/vi/ysgi7-J0Z_s/hqdefault.jpg"
+      "title": "Dengarlah Dulu.. (Ulangan)",
+      "meta": "TV1 · Now until 6:45 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
       "source": "On RTMKlik",
-      "title": "Kerambit",
-      "meta": "TV2 · Now until 11:55 AM",
-      "image": "https://i.ytimg.com/vi/yNBT3rXbdCc/hq720.jpg"
+      "title": "BERITA MANDARIN",
+      "meta": "TV2 · Now until 7:00 PM",
+      "image": "https://i.ytimg.com/vi/sb_pcLnAYGQ/hq720.jpg"
     }
   ],
   "com.vuclip.viu.tv": [
