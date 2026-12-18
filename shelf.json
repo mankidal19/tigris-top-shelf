@@ -97,16 +97,16 @@
   ],
   "com.tm.unifitv.tv": [
     {
-      "source": "Live soon",
+      "source": "On TV now",
       "title": "A-League Men 26/27 MW 9 - Sydney FC vs Perth Glory",
-      "meta": "SPOTV · Live · 4:35 PM – 7:00 PM",
+      "meta": "SPOTV · Live · Now until 7:00 PM",
       "image": "https://r2.thesportsdb.com/images/media/event/thumb/7ein3p1700302243.jpg"
     },
     {
       "source": "On TV now",
-      "title": "BERSAMAMU 2026/2027",
-      "meta": "TV3 · Now until 4:30 PM",
-      "image": "https://i.ytimg.com/vi/7yyZ_V-gDFc/hq720.jpg"
+      "title": "FIQH WANITA 2015",
+      "meta": "TV3 · Now until 5:00 PM",
+      "image": "https://i.ytimg.com/vi/C2Y1wX6DFdo/hqdefault.jpg"
     },
     {
       "source": "On TV now",
@@ -142,9 +142,9 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "Kalam Wahyu (MTHQA) 2025",
-      "meta": "TV1 · Now until 4:30 PM",
-      "image": "https://i.ytimg.com/vi/aKzExjLDIBA/hq720.jpg"
+      "title": "Persada Jurnal 2026 (Ulangan)",
+      "meta": "TV1 · Now until 5:00 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
       "source": "On RTMKlik",
