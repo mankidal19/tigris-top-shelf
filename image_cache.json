@@ -729,7 +729,7 @@
  },
  "about|series|europe outside your tent romantic italy": {
   "url": "",
-  "at": "2026-12-16"
+  "at": "2026-12-19"
  },
  "about|series|family by choice": {
   "url": "Drama Comedy Romance  Yoon Ju-won is a bright, down-to-earth girl who lives with her single father, Yoon Jeong-jae, when Kim San-ha and Kang Hae-jun, two boys from complicated circumstances, come into her life. Her father takes in the boys to grow up together as a family. Despite being unrelated by blood, Ju-won adores San-ha and Hae-jun and thinks of them as her brothers, no matter how differently others think or say. They reunite after a decade apart - facing new dynamics, unresolved pain and the complexities of adulthood.",
@@ -1021,7 +1021,7 @@
  },
  "about|series|show champion": {
   "url": "",
-  "at": "2026-12-12"
+  "at": "2026-12-19"
  },
  "about|series|singing undercover as festival staff pretending to be a track": {
   "url": "",
@@ -1070,6 +1070,10 @@
  "about|series|taeyeon unspecial live clip": {
   "url": "",
   "at": "2026-12-12"
+ },
+ "about|series|taiwan professional basketball league 2026 27": {
+  "url": "",
+  "at": "2026-12-19"
  },
  "about|series|taxi driver 3": {
   "url": "",
@@ -1377,7 +1381,7 @@
  },
  "series|europe outside your tent romantic italy": {
   "url": null,
-  "at": "2026-12-16"
+  "at": "2026-12-19"
  },
  "series|family by choice": {
   "url": "https://static.tvmaze.com/uploads/images/original_untouched/533/1334810.jpg",
@@ -1493,7 +1497,7 @@
  },
  "series|show champion": {
   "url": null,
-  "at": "2026-12-12"
+  "at": "2026-12-19"
  },
  "series|sixth sense b side": {
   "url": null,
@@ -1504,6 +1508,10 @@
   "at": "2026-12-19"
  },
  "series|sugar baby": {
+  "url": null,
+  "at": "2026-12-19"
+ },
+ "series|taiwan professional basketball league 2026 27": {
   "url": null,
   "at": "2026-12-19"
  },
@@ -2010,6 +2018,10 @@
  "sports|a league men 26 27 mw 9 adelaide united vs brisbane roar fc": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/y7hb2f1547476364.jpg",
   "at": "2026-12-15"
+ },
+ "sports|a league men 26 27 mw 9 brisbane roar fc vs western sydney wanderers fc": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/y7hb2f1547476364.jpg",
+  "at": "2026-12-19"
  },
  "sports|a league men 26 27 mw 9 sydney fc vs perth glory": {
   "url": "https://r2.thesportsdb.com/images/media/event/thumb/7ein3p1700302243.jpg",
@@ -3071,6 +3083,10 @@
   "url": null,
   "at": "2026-12-11"
  },
+ "sports|professional fighters league highlights pfl mena 12": {
+  "url": null,
+  "at": "2026-12-19"
+ },
  "sports|psg tv nice vs psg": {
   "url": null,
   "at": "2026-11-24"
@@ -3375,6 +3391,10 @@
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/r4805d1784729827.jpg",
   "at": "2026-12-03"
  },
+ "sports|uefa conference league ajax vs getafe md6": {
+  "url": "https://r2.thesportsdb.com/images/media/event/thumb/5dpg8n1787937400.jpg",
+  "at": "2026-12-19"
+ },
  "sports|uefa conference league ajax vs thun md4": {
   "url": "https://r2.thesportsdb.com/images/media/event/thumb/jfztcq1787937401.jpg",
   "at": "2026-11-27"
@@ -3581,7 +3601,7 @@
  },
  "sports|wtt finals hong kong 2026 day 4 session 1": {
   "url": null,
-  "at": "2026-12-12"
+  "at": "2026-12-19"
  },
  "sports|wtt finals hong kong 2026 day 4 session 2": {
   "url": null,
@@ -3622,6 +3642,10 @@
  "youtube|tv1|agrotek 2025 ulangan": {
   "url": null,
   "at": "2026-12-13"
+ },
+ "youtube|tv1|air yassin ulangan": {
+  "url": null,
+  "at": "2026-12-19"
  },
  "youtube|tv1|amanat wasiat sumayyah ulangan": {
   "url": null,
@@ -4143,6 +4167,14 @@
   "url": null,
   "at": "2026-12-09"
  },
+ "youtube|tv2|zoom in bersama revolusi dangdut": {
+  "url": null,
+  "at": "2026-12-19"
+ },
+ "youtube|tv3|adik bam bam": {
+  "url": "https://i.ytimg.com/vi/vyxKH3adZMg/hqdefault.jpg",
+  "at": "2026-12-19"
+ },
  "youtube|tv3|anugerah tanpa cahaya": {
   "url": "https://i.ytimg.com/vi/uMHFn-Odp0E/hq720.jpg",
   "at": "2026-12-14"
@@ -4454,6 +4486,10 @@
  "youtube|tv9|mentor ss 3 weekly": {
   "url": null,
   "at": "2026-11-20"
+ },
+ "youtube|tv9|mustika": {
+  "url": "https://i.ytimg.com/vi/OnaMmA7rzPI/hq720.jpg",
+  "at": "2026-12-19"
  },
  "youtube|tv9|my qurantime 2 0": {
   "url": "https://i.ytimg.com/vi/zRIgX3HhQR8/hq720.jpg",
