@@ -877,7 +877,7 @@
  },
  "about|series|knowing bros": {
   "url": "",
-  "at": "2026-12-16"
+  "at": "2026-12-19"
  },
  "about|series|leona lewis bleeding love": {
   "url": "",
@@ -1449,7 +1449,7 @@
  },
  "series|just human friends": {
   "url": null,
-  "at": "2026-12-13"
+  "at": "2026-12-19"
  },
  "series|khun sa che khun che nisa": {
   "url": null,
@@ -1457,7 +1457,7 @@
  },
  "series|knowing bros": {
   "url": null,
-  "at": "2026-12-16"
+  "at": "2026-12-19"
  },
  "series|kudrat 1968 high council": {
   "url": null,
@@ -2219,6 +2219,10 @@
   "url": "https://r2.thesportsdb.com/images/media/event/thumb/ph2bph1754040897.jpg",
   "at": "2026-12-14"
  },
+ "sports|bundesliga leverkusen vs frankfurt l": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/uststt1422059550.jpg",
+  "at": "2026-12-19"
+ },
  "sports|bundesliga leverkusen vs monchengladbach l": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/uststt1422059550.jpg",
   "at": "2026-12-05"
@@ -2843,6 +2847,10 @@
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
   "at": "2026-12-19"
  },
+ "sports|laliga valencia vs espanyol l": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
+  "at": "2026-12-19"
+ },
  "sports|laliga valencia vs osasuna l": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
   "at": "2026-11-29"
@@ -3282,6 +3290,10 @@
  "sports|super lig fenerbahce vs trabzonspor": {
   "url": null,
   "at": "2026-12-18"
+ },
+ "sports|super lig galatasaray vs alanyaspor l": {
+  "url": null,
+  "at": "2026-12-19"
  },
  "sports|super lig galatasaray vs samsunspor": {
   "url": "https://r2.thesportsdb.com/images/media/event/thumb/vh6png1786706437.jpg",
@@ -3786,6 +3798,10 @@
  "youtube|tv1|diari borneo ulangan": {
   "url": null,
   "at": "2026-12-17"
+ },
+ "youtube|tv1|diari rawat 2026 ulangan": {
+  "url": null,
+  "at": "2026-12-19"
  },
  "youtube|tv1|digital massa ulangan": {
   "url": null,
@@ -4626,6 +4642,10 @@
  "youtube|tv9|scarlet heart": {
   "url": null,
   "at": "2026-12-10"
+ },
+ "youtube|tv9|selera sado 2018": {
+  "url": "https://i.ytimg.com/vi/AsiRrJod4YY/hq720.jpg",
+  "at": "2026-12-19"
  },
  "youtube|tv9|senang terhibur shorts 2019": {
   "url": null,
