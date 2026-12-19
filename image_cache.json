@@ -693,7 +693,7 @@
  },
  "about|series|cyril simply magic": {
   "url": "",
-  "at": "2026-12-13"
+  "at": "2026-12-19"
  },
  "about|series|date my friend": {
   "url": "Romance",
@@ -1345,7 +1345,7 @@
  },
  "series|cyril simply magic": {
   "url": null,
-  "at": "2026-12-13"
+  "at": "2026-12-19"
  },
  "series|danny go": {
   "url": null,
@@ -2028,6 +2028,10 @@
   "at": "2026-12-15"
  },
  "sports|a league men 26 27 mw 9 brisbane roar fc vs western sydney wanderers fc": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/y7hb2f1547476364.jpg",
+  "at": "2026-12-19"
+ },
+ "sports|a league men 26 27 mw 9 melbourne city fc vs melbourne victory": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/y7hb2f1547476364.jpg",
   "at": "2026-12-19"
  },
@@ -3431,6 +3435,10 @@
   "url": "https://r2.thesportsdb.com/images/media/event/thumb/ibtvfi1787937396.jpg",
   "at": "2026-12-18"
  },
+ "sports|uefa conference league panathinaikos vs brighton md6": {
+  "url": "https://r2.thesportsdb.com/images/media/event/thumb/b38uvf1787937437.jpg",
+  "at": "2026-12-19"
+ },
  "sports|uefa conference league riga vs atalanta md5": {
   "url": null,
   "at": "2026-12-11"
@@ -4007,6 +4015,10 @@
   "url": null,
   "at": "2026-11-23"
  },
+ "youtube|tv2|fyp": {
+  "url": "https://i.ytimg.com/vi/J8EvtMbxx6U/hq720.jpg",
+  "at": "2026-12-19"
+ },
  "youtube|tv2|gila gila remaja": {
   "url": "https://i.ytimg.com/vi/btPnLFv92J8/hq720.jpg",
   "at": "2026-12-12"
@@ -4395,6 +4407,10 @@
   "url": null,
   "at": "2026-11-20"
  },
+ "youtube|tv3|women talk": {
+  "url": "https://i.ytimg.com/vi/HbfZW9ljz_8/hq720.jpg",
+  "at": "2026-12-19"
+ },
  "youtube|tv9|airmata nur salina": {
   "url": null,
   "at": "2026-11-28"
@@ -4458,6 +4474,10 @@
  "youtube|tv9|dia my x u": {
   "url": null,
   "at": "2026-11-25"
+ },
+ "youtube|tv9|fay tom": {
+  "url": "https://i.ytimg.com/vi/ZyypuwY4avQ/hqdefault.jpg",
+  "at": "2026-12-19"
  },
  "youtube|tv9|harith fayyadh": {
   "url": "https://i.ytimg.com/vi/4yPzZRrUpDY/hq720.jpg",
