@@ -1245,7 +1245,7 @@
  },
  "about|series|you can cook with sam kim": {
   "url": "",
-  "at": "2026-12-17"
+  "at": "2026-12-20"
  },
  "about|series|yuqi i like you special clip": {
   "url": "",
@@ -1601,7 +1601,7 @@
  },
  "series|you can cook with sam kim": {
   "url": null,
-  "at": "2026-12-17"
+  "at": "2026-12-20"
  },
  "sports|2026 27 alm mini match mw 5 brisbane roar fc vs sydney fc": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/y7hb2f1547476364.jpg",
@@ -1638,6 +1638,10 @@
  "sports|2026 27 paddy power world darts championship day 1 last 128": {
   "url": null,
   "at": "2026-12-11"
+ },
+ "sports|2026 27 paddy power world darts championship day 10 session 1 last 64": {
+  "url": null,
+  "at": "2026-12-20"
  },
  "sports|2026 27 paddy power world darts championship day 2 session 2 last 128": {
   "url": null,
@@ -2263,6 +2267,10 @@
   "url": null,
   "at": "2026-12-07"
  },
+ "sports|caf cc durban city vs al ahly tripoli": {
+  "url": null,
+  "at": "2026-12-20"
+ },
  "sports|caf cc durban city vs azam fc": {
   "url": null,
   "at": "2026-12-14"
@@ -2401,7 +2409,7 @@
  },
  "sports|ferrari challenge highlights barcelona finals ii": {
   "url": null,
-  "at": "2026-12-07"
+  "at": "2026-12-20"
  },
  "sports|ferrari challenge trofeo pirelli race 2 barcelona": {
   "url": null,
@@ -2982,6 +2990,10 @@
  "sports|one highlights ofn 50": {
   "url": null,
   "at": "2026-12-19"
+ },
+ "sports|one last backhand stan wawrinka farewell programme": {
+  "url": null,
+  "at": "2026-12-20"
  },
  "sports|premier padel barcelona finals 3rd place": {
   "url": null,
@@ -4067,6 +4079,10 @@
   "url": "https://i.ytimg.com/vi/vw43FEeznOg/hqdefault.jpg",
   "at": "2026-12-04"
  },
+ "youtube|tv2|kedai kerja": {
+  "url": "https://i.ytimg.com/vi/KcxlDwcrCkI/hq720.jpg",
+  "at": "2026-12-20"
+ },
  "youtube|tv2|kemuncak anugerah seri angkasa 2026": {
   "url": "https://i.ytimg.com/vi/zNd8t_CYrUI/hq720.jpg",
   "at": "2026-12-05"
@@ -4398,6 +4414,10 @@
  "youtube|tv3|reset jalan kedua": {
   "url": "https://i.ytimg.com/vi/swPRPVB_seQ/hq720.jpg",
   "at": "2026-12-13"
+ },
+ "youtube|tv3|ringkasan petang 5 min 2026 2027": {
+  "url": null,
+  "at": "2026-12-20"
  },
  "youtube|tv3|rumah menanti cahaya": {
   "url": "https://i.ytimg.com/vi/wjvF2Yx3kh4/hq720.jpg",
