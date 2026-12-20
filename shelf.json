@@ -1,33 +1,33 @@
 {
   "com.netflix.ninja": [
     {
-      "title": "Living the Dream",
+      "title": "Trinity",
+      "meta": "Netflix · #7 in TV",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/649/1624492.jpg",
+      "source": "Top 10 in Malaysia"
+    },
+    {
+      "title": "Maestro",
+      "meta": "Netflix · S4 · 6 episodes · Out Fri 18 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/436/1091560.jpg",
+      "source": "New on Netflix"
+    },
+    {
+      "title": "Más allá de la sociedad",
+      "meta": "Netflix · S1 · 3 episodes · Out Fri 18 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646382.jpg",
+      "source": "New on Netflix"
+    },
+    {
+      "title": "Raising The Cannons",
       "meta": "Netflix · S1 · 8 episodes · Out Fri 18 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1631087.jpg",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646433.jpg",
       "source": "New on Netflix"
     },
     {
-      "title": "Chasing Shadows",
-      "meta": "Netflix · S1 · 7 episodes · Out Fri 18 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646390.jpg",
-      "source": "New on Netflix"
-    },
-    {
-      "title": "Chiranjeevi's Megaverse",
-      "meta": "Netflix · S1 E1 · Out Fri 18 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646434.jpg",
-      "source": "New on Netflix"
-    },
-    {
-      "title": "Unaccustomed Earth",
+      "title": "Sonra Gözler Görür",
       "meta": "Netflix · S1 · 8 episodes · Out Thu 17 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646022.jpg",
-      "source": "New on Netflix"
-    },
-    {
-      "title": "Quiztopia",
-      "meta": "Netflix · S1 · 8 episodes · Out Thu 17 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646013.jpg",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1645994.jpg",
       "source": "New on Netflix"
     }
   ],
@@ -45,61 +45,61 @@
       "source": "New on Prime Video"
     },
     {
-      "title": "Maxton Hall",
-      "meta": "Prime Video · S3 · 2 episodes · Out Wed 9 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/656/1642159.jpg",
+      "title": "The Chosen",
+      "meta": "Prime Video · Out Mon 14 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/383/958755.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "Panchayat",
-      "meta": "Prime Video · S5 · 8 episodes · Out Thu 3 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/655/1639611.jpg",
+      "title": "Beast Games",
+      "meta": "Prime Video · S3 · 2 episodes · Coming Wed 23 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/553/1382555.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "The Boy Who Stole Billions?",
-      "meta": "Prime Video · S1 · 3 episodes · Out Mon 30 Nov",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/654/1635295.jpg",
+      "title": "Quiz from God",
+      "meta": "Prime Video · S1 · 8 episodes · Out Fri 4 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633707.jpg",
       "source": "New on Prime Video"
     }
   ],
   "com.google.android.youtube.tv": [
     {
-      "title": "INTRO + 퇴사할게여 (Narr. 기안84) - 소연 (SOYEON) [2026 KBS 가요대축제 글로벌 페스티벌] | KBS 261218 방송",
-      "meta": "YouTube · KBS Kpop · 5 min",
-      "image": "https://i.ytimg.com/vi/iXWsW5FPKp0/hq720.jpg",
+      "title": "『劇場版ハイキュー!! VS 小さな巨人』ティザーPV｜2027年6月4日(金)公開！",
+      "meta": "YouTube · TOHO animation チャンネル · 1 min",
+      "image": "https://i.ytimg.com/vi/S3iBRgoDH9g/hq720.jpg",
       "source": "Recommended for you"
     },
     {
-      "title": "Smartphone Awards 2026!",
-      "meta": "YouTube · Marques Brownlee · 34 min",
-      "image": "https://i.ytimg.com/vi/FKPw0JcmFrE/hq720.jpg",
+      "title": "4 Flowers + 별이 빛나는 밤 - 마마무 (MAMAMOO) [2026 KBS 가요대축제 글로벌 페스티벌] | KBS 261218 방송",
+      "meta": "YouTube · KBS Kpop · 7 min",
+      "image": "https://i.ytimg.com/vi/tGZ_-WwTBaw/hq720.jpg",
       "source": "Recommended for you"
     },
     {
-      "title": "AL-MA'THURAT AS-SUGHRA (Bacaan Pagi) oleh Ustaz Khairul Anuar Basri | المأثورات الصغرى",
-      "meta": "YouTube · 27 min",
-      "image": "https://i.ytimg.com/vi/mbiXJN5xii4/hq720.jpg",
+      "title": "I'm Sorry for Starting This",
+      "meta": "YouTube · Marques Brownlee · 14 min",
+      "image": "https://i.ytimg.com/vi/565uU9YEP18/hq720.jpg",
+      "source": "Recommended for you"
+    },
+    {
+      "title": "ATEEZ - Doomsday (From \"MARVEL Rivals: Galactic Tunes Vol. 3\")",
+      "meta": "YouTube · MarvelMusicVEVO · 3 min",
+      "image": "https://i.ytimg.com/vi/nzI3QSotFtM/hq720.jpg",
+      "source": "Recommended for you"
+    },
+    {
+      "title": "Al-Quran Penenang Jiwa ❤️ Murottal Pagi Merdu untuk Hati yang Lebih Damai - Alaa Aqel",
+      "meta": "YouTube · 1 h 21 min",
+      "image": "https://i.ytimg.com/vi/Wib32_orIzs/hq720.jpg",
       "source": "Watched before"
-    },
-    {
-      "title": "New Manga by Masashi Kishimoto | Latest Video | NARUTO",
-      "meta": "YouTube · NARUTO / BORUTO Official Channel · 2 min",
-      "image": "https://i.ytimg.com/vi/msjHeUBGItM/hq720.jpg",
-      "source": "Recommended for you"
-    },
-    {
-      "title": "Uncle Roger Meets Jamie Oliver",
-      "meta": "YouTube · mrnigelng · 18 min",
-      "image": "https://i.ytimg.com/vi/0TNw14wcK7o/hq720.jpg",
-      "source": "Recommended for you"
     }
   ],
   "com.tm.unifitv.tv": [
     {
-      "source": "Live soon",
+      "source": "On TV now",
       "title": "A-League Men 26/27 MW 9 - Adelaide United vs Newcastle Jets",
-      "meta": "SPOTV · Live · 3:55 PM – 6:00 PM",
+      "meta": "SPOTV · Live · Now until 6:00 PM",
       "image": "https://r2.thesportsdb.com/images/media/event/thumb/iwajl21700302194.jpg"
     },
     {
@@ -110,21 +110,21 @@
     },
     {
       "source": "On TV now",
-      "title": "QALBU",
-      "meta": "TV9 · Now until 3:30 PM",
-      "image": "https://i.ytimg.com/vi/eRy2Oc6UZTE/hqdefault.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "The Great Escape: Urban Legends",
-      "meta": "tvN HD · Now until 3:30 PM",
+      "title": "World Dice Tour 4",
+      "meta": "tvN HD · Now until 5:30 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/E81EA250-61A3-4778-9E6D-4648A2E391A1/0-16x9.jpg?width=1280"
     },
     {
       "source": "On TV now",
       "title": "TSUKIMICHI -MOONLIT FANTASY",
-      "meta": "Animax · Now until 3:10 PM",
+      "meta": "Animax · Now until 4:40 PM",
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/125206-UdWijVTgcC5t.jpg"
+    },
+    {
+      "source": "On TV now",
+      "title": "WTT Finals Hong Kong 2026 - Day 5 Session 2 Finals",
+      "meta": "SPOTV2 · Now until 7:30 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.jpg?width=1280"
     }
   ],
   "my.gov.rtm.tv": [
@@ -142,47 +142,47 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "Simfoni Alam 2026 (Ulangan)",
-      "meta": "TV1 · Now until 3:30 PM",
+      "title": "Sinei Kita Tok 2026",
+      "meta": "TV1 · Now until 4:30 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
       "source": "On RTMKlik",
-      "title": "WHAT SAY YOU",
-      "meta": "TV2 · Now until 4:00 PM",
-      "image": "https://i.ytimg.com/vi/4SEue--80UQ/hqdefault.jpg"
+      "title": "Youn's Kitchen",
+      "meta": "TV2 · Now until 5:00 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/907F5B90-0688-4EC2-ABEF-A69F7C842287/0-16x9.jpg?width=1280"
     }
   ],
   "com.vuclip.viu.tv": [
     {
-      "title": "Running Man (2026)",
-      "meta": "Viu · #4 trending in Malaysia",
-      "image": "https://prod-images.viu.com/617743966/78ea26f138eae0e1eb0dfd72d07efad90216f581?im=Resize,width=1280",
+      "title": "Wali Dalam Tangisan",
+      "meta": "Viu · #1 trending in Malaysia",
+      "image": "https://prod-images.viu.com/3728650868/d4a3251afb48290b3cd150bed36a658eb3700305?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Abang Imam Minah Skuter",
-      "meta": "Viu · #5 trending in Malaysia",
-      "image": "https://prod-images.viu.com/2206944558/4577d4a7bf78e18641458f2f62e45c6738b52b92?im=Resize,width=1280",
+      "title": "Good Partner 2",
+      "meta": "Viu · #3 trending in Malaysia",
+      "image": "https://prod-images.viu.com/1526870793/f9053745d62e4cdac6437656f29d1839ca1d72d9?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Bayangan Dendam",
-      "meta": "Viu · #8 trending in Malaysia",
-      "image": "https://prod-images.viu.com/2187216814/2d2dd8da5a6cf351940dbbb8bed3464df83d0d17?im=Resize,width=1280",
+      "title": "Cinta Dalam Sekam",
+      "meta": "Viu · #6 trending in Malaysia",
+      "image": "https://prod-images.viu.com/2786942835/da20c8298983929301a80cccc8fc57aa29f326df?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "The Hidden Hand (Dia Perempuan Sialan)",
-      "meta": "Viu · #9 trending in Malaysia",
-      "image": "https://prod-images.viu.com/4112872894/70072b138b2c583b98355e629c9f9fe44ca476f3?im=Resize,width=1280",
+      "title": "Good Partner",
+      "meta": "Viu · #7 trending in Malaysia",
+      "image": "https://prod-images.viu.com/1251043507/18fd0bcf7632946ea635c2e7afa4689bda632235?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Oh! My Guard",
-      "meta": "Viu · #10 trending in Malaysia",
-      "image": "https://prod-images.viu.com/1872234859/b0fc0fc13a8269ff3cda597a6e3ce0e61a2f0247?im=Resize,width=1280",
-      "source": "Trending in Malaysia"
+      "title": "The Rules Episode 8 Preview",
+      "meta": "Viu · Viu Original · New on Viu Scene",
+      "image": "https://www.viu.com/ott/viuscene/wp-content/uploads/2026/12/Thai-Horror-The-Rules-EP8-stills-viu-original-Dear-Metha-corridor-standing.jpeg",
+      "source": "New on Viu"
     }
   ]
 }
