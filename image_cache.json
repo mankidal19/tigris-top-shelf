@@ -941,7 +941,7 @@
  },
  "about|series|my daughter geum sa wol": {
   "url": "",
-  "at": "2026-12-15"
+  "at": "2026-12-20"
  },
  "about|series|my military valentine": {
   "url": "Drama Action Romance  A trembling and sweet inter-Korean love and unification project between a South Korean world star and a North Korean female warrior who joined the military.",
@@ -1161,7 +1161,7 @@
  },
  "about|series|the traitors usa 3": {
   "url": "",
-  "at": "2026-12-16"
+  "at": "2026-12-20"
  },
  "about|series|the village barber 2": {
   "url": "",
@@ -1473,7 +1473,7 @@
  },
  "series|my daughter geum sa wol": {
   "url": null,
-  "at": "2026-12-15"
+  "at": "2026-12-20"
  },
  "series|my military valentine": {
   "url": "https://static.tvmaze.com/uploads/images/original_untouched/522/1306749.jpg",
@@ -1573,7 +1573,7 @@
  },
  "series|the traitors usa 3": {
   "url": null,
-  "at": "2026-12-16"
+  "at": "2026-12-20"
  },
  "series|the village barber 2": {
   "url": null,
@@ -1648,6 +1648,10 @@
   "at": "2026-12-11"
  },
  "sports|2026 27 paddy power world darts championship day 10 session 1 last 64": {
+  "url": null,
+  "at": "2026-12-20"
+ },
+ "sports|2026 27 paddy power world darts championship day 10 session 2 last 64": {
   "url": null,
   "at": "2026-12-20"
  },
@@ -2255,6 +2259,10 @@
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/uststt1422059550.jpg",
   "at": "2026-12-06"
  },
+ "sports|bundesliga schalke vs monchengladbach l": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/uststt1422059550.jpg",
+  "at": "2026-12-20"
+ },
  "sports|bundesliga stuttgart vs frankfurt l": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/uststt1422059550.jpg",
   "at": "2026-11-28"
@@ -2675,6 +2683,10 @@
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
   "at": "2026-11-21"
  },
+ "sports|laliga alaves vs elche l": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
+  "at": "2026-12-20"
+ },
  "sports|laliga alaves vs espanyol": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
   "at": "2026-12-05"
@@ -2762,6 +2774,10 @@
  "sports|laliga getafe vs atletico madrid l": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
   "at": "2026-11-22"
+ },
+ "sports|laliga getafe vs levante l": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
+  "at": "2026-12-20"
  },
  "sports|laliga getafe vs valencia": {
   "url": "https://r2.thesportsdb.com/images/media/event/thumb/it2o8p1784904617.jpg",
@@ -3663,6 +3679,10 @@
   "url": null,
   "at": "2026-12-05"
  },
+ "sports|women s team golf league s1 semifinal 1": {
+  "url": null,
+  "at": "2026-12-20"
+ },
  "sports|wrc highlights end of season review": {
   "url": null,
   "at": "2026-11-30"
@@ -3926,6 +3946,10 @@
  "youtube|tv1|panorama 2025 ulangan": {
   "url": null,
   "at": "2026-11-28"
+ },
+ "youtube|tv1|pantang dicabar": {
+  "url": "https://i.ytimg.com/vi/BDfxCiVN24k/hq720.jpg",
+  "at": "2026-12-20"
  },
  "youtube|tv1|pasongan": {
   "url": "https://i.ytimg.com/vi/bTXtVodcLd0/hq720.jpg",
