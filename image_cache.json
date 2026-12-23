@@ -1177,7 +1177,7 @@
  },
  "about|series|who knows your secret": {
   "url": "",
-  "at": "2026-12-19"
+  "at": "2026-12-23"
  },
  "about|series|world dice tour 4": {
   "url": "",
@@ -1529,7 +1529,7 @@
  },
  "series|who knows your secret": {
   "url": null,
-  "at": "2026-12-19"
+  "at": "2026-12-23"
  },
  "series|world dice tour 4": {
   "url": null,
@@ -3327,6 +3327,10 @@
   "url": "https://r2.thesportsdb.com/images/media/event/thumb/o6s9nc1787915660.jpg",
   "at": "2026-11-24"
  },
+ "sports|uefa champions league roma vs sporting md6": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/r4805d1784729827.jpg",
+  "at": "2026-12-23"
+ },
  "sports|uefa champions league sabah fk vs barcelona md5 l": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/r4805d1784729827.jpg",
   "at": "2026-11-25"
@@ -3790,6 +3794,10 @@
  "youtube|tv1|nadi cergas ulangan": {
   "url": null,
   "at": "2026-12-22"
+ },
+ "youtube|tv1|ops bencana ulangan": {
+  "url": null,
+  "at": "2026-12-23"
  },
  "youtube|tv1|panorama 2025 ulangan": {
   "url": null,
