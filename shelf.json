@@ -1,37 +1,43 @@
 {
   "com.netflix.ninja": [
     {
-      "title": "Midnight Diner: Tokyo Stories",
-      "meta": "Netflix · S3 E10 · New today",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/549746.jpg",
+      "title": "The Adam Ray Show",
+      "meta": "Netflix · S1 E30 · Out Fri 18 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/632/1580086.jpg",
       "source": "New on Netflix"
     },
     {
-      "title": "Maestro",
-      "meta": "Netflix · S4 · 6 episodes · Out Fri 18 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/436/1091560.jpg",
-      "source": "New on Netflix"
-    },
-    {
-      "title": "Más allá de la sociedad",
-      "meta": "Netflix · S1 · 3 episodes · Out Fri 18 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646382.jpg",
-      "source": "New on Netflix"
-    },
-    {
-      "title": "Raising the Cannons",
+      "title": "Living the Dream",
       "meta": "Netflix · S1 · 8 episodes · Out Fri 18 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646433.jpg",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1631087.jpg",
       "source": "New on Netflix"
     },
     {
-      "title": "Quiztopia",
+      "title": "Chasing Shadows",
+      "meta": "Netflix · S1 · 7 episodes · Out Fri 18 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646390.jpg",
+      "source": "New on Netflix"
+    },
+    {
+      "title": "Chiranjeevi's Megaverse",
+      "meta": "Netflix · S1 E1 · Out Fri 18 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646434.jpg",
+      "source": "New on Netflix"
+    },
+    {
+      "title": "Unaccustomed Earth",
       "meta": "Netflix · S1 · 8 episodes · Out Thu 17 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646013.jpg",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1646022.jpg",
       "source": "New on Netflix"
     }
   ],
   "com.amazon.amazonvideo.livingroom": [
+    {
+      "title": "Eşref Tek",
+      "meta": "Prime Video · S1 E2 · Out Tue 22 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/659/1647867.jpg",
+      "source": "New on Prime Video"
+    },
     {
       "title": "A Tale of the Secret Saint",
       "meta": "Prime Video · S1 E13 · Out Sat 19 Dec",
@@ -39,59 +45,53 @@
       "source": "New on Prime Video"
     },
     {
-      "title": "Call Me Bae",
-      "meta": "Prime Video · S2 · 8 episodes · Out Thu 17 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1645977.jpg",
+      "title": "Beast Games",
+      "meta": "Prime Video · S3 · 2 episodes · Coming Wed 30 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/553/1382555.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "One Night in Idaho: The College Murders",
-      "meta": "Prime Video · S2 E1 · Coming Mon 28 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630853.jpg",
+      "title": "Maxton Hall",
+      "meta": "Prime Video · S3 · 2 episodes · Out Wed 9 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/656/1642159.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "The Chosen",
-      "meta": "Prime Video · Out Mon 14 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/383/958755.jpg",
-      "source": "New on Prime Video"
-    },
-    {
-      "title": "Quiz from God",
-      "meta": "Prime Video · S1 · 8 episodes · Out Fri 4 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633707.jpg",
+      "title": "Panchayat",
+      "meta": "Prime Video · S5 · 8 episodes · Out Thu 3 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/655/1639611.jpg",
       "source": "New on Prime Video"
     }
   ],
   "com.google.android.youtube.tv": [
     {
-      "title": "4 Flowers + 별이 빛나는 밤 - 마마무 (MAMAMOO) [2026 KBS 가요대축제 글로벌 페스티벌] | KBS 261218 방송",
-      "meta": "YouTube · KBS Kpop · 7 min",
-      "image": "https://i.ytimg.com/vi/tGZ_-WwTBaw/hq720.jpg",
+      "title": "RESCENE 'PULSE' Album Live",
+      "meta": "YouTube · RESCENE · 17 min",
+      "image": "https://i.ytimg.com/vi/Hi0kFhZi3xE/hq720.jpg",
       "source": "Recommended for you"
     },
     {
-      "title": "I'm Sorry for Starting This",
-      "meta": "YouTube · Marques Brownlee · 14 min",
-      "image": "https://i.ytimg.com/vi/565uU9YEP18/hq720.jpg",
+      "title": "Foldable Phones Should Have Failed. Why Didn’t They?",
+      "meta": "YouTube · Mrwhosetheboss · 15 min",
+      "image": "https://i.ytimg.com/vi/7OFVKTmT1pI/hq720.jpg",
       "source": "Recommended for you"
     },
     {
-      "title": "AL-MA'THURAT AS-SUGHRA (Zikir Pagi) oleh Hazamin INTEAM | المأثورات الصغرى",
-      "meta": "YouTube · 22 min",
-      "image": "https://i.ytimg.com/vi/yV0FYjFnBF0/hq720.jpg",
+      "title": "The 4th Pinggyego AwardsㅣEP.125",
+      "meta": "YouTube · 뜬뜬 DdeunDdeun · 2 h 53 min",
+      "image": "https://i.ytimg.com/vi/SgA9TnYXv_k/hq720.jpg",
+      "source": "Recommended for you"
+    },
+    {
+      "title": "Relaxing Quran Recitation Murottal Pagi Pembuka Rezeki | Surah Al Waqiah,Ar Rahman,Yasin,Al Mulk",
+      "meta": "YouTube · 1 h 11 min",
+      "image": "https://i.ytimg.com/vi/dBxM_osRXbo/hq720.jpg",
       "source": "Watched before"
     },
     {
-      "title": "『劇場版ハイキュー!! VS 小さな巨人』ティザーPV｜2027年6月4日(金)公開！",
-      "meta": "YouTube · TOHO animation チャンネル · 1 min",
-      "image": "https://i.ytimg.com/vi/S3iBRgoDH9g/hq720.jpg",
-      "source": "Recommended for you"
-    },
-    {
-      "title": "ATEEZ - Doomsday (From \"MARVEL Rivals: Galactic Tunes Vol. 3\")",
-      "meta": "YouTube · MarvelMusicVEVO · 3 min",
-      "image": "https://i.ytimg.com/vi/nzI3QSotFtM/hq720.jpg",
+      "title": "Moon Byul 'When Winter Comes' MV",
+      "meta": "YouTube · MAMAMOO · 4 min",
+      "image": "https://i.ytimg.com/vi/wAznlC7mHTA/hq720.jpg",
       "source": "Recommended for you"
     }
   ],
@@ -104,15 +104,15 @@
     },
     {
       "source": "On TV now",
-      "title": "PEREMPUAN TIDAK TERNIKAH",
-      "meta": "TV3 · Now until 7:00 PM",
-      "image": "https://i.ytimg.com/vi/tEex87v5l9A/hq720.jpg"
+      "title": "DOA YANG TERLINDUNG 2",
+      "meta": "TV3 · Now until 8:00 PM",
+      "image": "https://i.ytimg.com/vi/AxC0NMQCkRY/hq720.jpg"
     },
     {
       "source": "On TV now",
-      "title": "SUPA STRIKAS (SEASON 4 - 6)",
-      "meta": "TV9 · Now until 7:00 PM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/01A5D01A-1DAE-4E0F-8003-0B570E9F474E/0-16x9.jpg?width=1280"
+      "title": "BULETIN TV9 2026/2027",
+      "meta": "TV9 · Now until 7:50 PM",
+      "image": "https://i.ytimg.com/vi/K2EvxcF6Nc0/hq720.jpg"
     },
     {
       "source": "On TV now",
@@ -122,9 +122,9 @@
     },
     {
       "source": "On TV now",
-      "title": "MY LOVE STORY WITH YAMADA-KUN AT LV999",
-      "meta": "Animax · Now until 7:10 PM",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/154965-9AwJG3nVokqG.jpg"
+      "title": "BLACK CLOVER",
+      "meta": "Animax · Now until 7:40 PM",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/97940-1URQdQ4U1a0b.jpg"
     }
   ],
   "my.gov.rtm.tv": [
@@ -148,41 +148,41 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "BERITA MANDARIN",
-      "meta": "TV2 · Now until 7:00 PM",
-      "image": "https://i.ytimg.com/vi/sb_pcLnAYGQ/hq720.jpg"
+      "title": "BERITA TAMIL",
+      "meta": "TV2 · Now until 8:00 PM",
+      "image": "https://i.ytimg.com/vi/TekL3OKEIF0/hqdefault.jpg"
     }
   ],
   "com.vuclip.viu.tv": [
     {
-      "title": "Wali Dalam Tangisan",
-      "meta": "Viu · #1 trending in Malaysia",
-      "image": "https://prod-images.viu.com/3728650868/d4a3251afb48290b3cd150bed36a658eb3700305?im=Resize,width=1280",
+      "title": "Running Man (2026)",
+      "meta": "Viu · #4 trending in Malaysia",
+      "image": "https://prod-images.viu.com/617743966/78ea26f138eae0e1eb0dfd72d07efad90216f581?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Good Partner 2",
-      "meta": "Viu · #3 trending in Malaysia",
-      "image": "https://prod-images.viu.com/1526870793/f9053745d62e4cdac6437656f29d1839ca1d72d9?im=Resize,width=1280",
+      "title": "Abang Imam Minah Skuter",
+      "meta": "Viu · #6 trending in Malaysia",
+      "image": "https://prod-images.viu.com/2206944558/4577d4a7bf78e18641458f2f62e45c6738b52b92?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Cinta Dalam Sekam",
-      "meta": "Viu · #5 trending in Malaysia",
-      "image": "https://prod-images.viu.com/2786942835/da20c8298983929301a80cccc8fc57aa29f326df?im=Resize,width=1280",
+      "title": "The Hidden Hand (Dia Perempuan Sialan)",
+      "meta": "Viu · #9 trending in Malaysia",
+      "image": "https://prod-images.viu.com/4112872894/70072b138b2c583b98355e629c9f9fe44ca476f3?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Persis Boneka",
-      "meta": "Viu · #7 trending in Malaysia",
-      "image": "https://prod-images.viu.com/3054084619/4adb41c3da3716e029972602ce14c8cf44d0ffc6?im=Resize,width=1280",
+      "title": "Bayangan Dendam",
+      "meta": "Viu · #10 trending in Malaysia",
+      "image": "https://prod-images.viu.com/2187216814/2d2dd8da5a6cf351940dbbb8bed3464df83d0d17?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Good Partner",
-      "meta": "Viu · #8 trending in Malaysia",
-      "image": "https://prod-images.viu.com/1251043507/18fd0bcf7632946ea635c2e7afa4689bda632235?im=Resize,width=1280",
-      "source": "Trending in Malaysia"
+      "title": "One of a Kind Romance",
+      "meta": "Viu · Viu Original · New on Viu Scene",
+      "image": "https://www.viu.com/ott/viuscene/wp-content/uploads/2026/12/feauture-image-Joy-Park-Soo-Yeong-as-Kong-Yu-Il-Kim-Hyun-Jin-as-Tak-Mu-I-One-of-a-Kind-Romance-ep10-kdrama-rom-com-viu-original.jpg",
+      "source": "New on Viu"
     }
   ]
 }
