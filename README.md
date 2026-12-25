@@ -158,7 +158,8 @@ to change it:
   genres and synopsis come from its page for the `titles` country, and titles without a page there are
   left out; having one doesn't prove the title streams there. No login; the pages carry their content
   as JSON. `"rows"` names rows of the `titles` country's browse pages (the page's address after `/browse/`:
-  `hulu`, or `page-4c4b…` for the Disney brand page), such as "New to Hulu" and "Featured"; their
+  `hulu`, or `page-4c4b…` for the Disney brand page and `page-8e12…` for Asian Spotlight), such as "New to
+  Hulu", "Featured" and "Malaysian Movies and Series" (other names head their cards as they are); their
   titles alternate with the Top 10's, so each shelf has both, and either stands in when the other
   fails. One page fetch per list each run, plus one for each title not yet in `image_cache.json`.
 - `{"rtmklik": {"max_specials": 2, "channels": ["Sukan+"], "guide": {"unifi": ["TV1", "TV2"]}}}`:

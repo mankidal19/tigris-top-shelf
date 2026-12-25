@@ -1062,7 +1062,8 @@ def disneyplus_cards(source, before=None):
         log(f"Disney+: Top 10 failed ({e})")
     for page, names in (source.get("rows") or {}).items():
         try:
-            rows += [(entity, title, None, "New on Disney+" if norm(name).startswith("new") else "Featured on Disney+")
+            rows += [(entity, title, None, "New on Disney+" if norm(name).startswith("new") else
+                      "Featured on Disney+" if norm(name) == "featured" else name)
                      for entity, title, name in disneyplus_rows(titles, page, names)]
         except Exception as e:
             log(f"Disney+: {page} failed ({e})")
