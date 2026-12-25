@@ -9,6 +9,7 @@ Tigris shows that app's cards as a full-width slideshow.
 | Netflix | `com.netflix.ninja` | Netflix's official Top 10 shows in Malaysia (5 different ones each run), topped up with new episodes |
 | Viu | `com.vuclip.viu.tv` | Viu's Top 10 trending shows in Malaysia (5 different ones each run) with Viu's own covers, from Viu Scene. When Viu Scene fails, the newest episodes of Viu Malaysia's shows on YouTube |
 | Prime Video | `com.amazon.amazonvideo.livingroom` | New and upcoming episodes, from TVmaze |
+| Disney+ | `com.disney.disneyplus` | Disney+'s daily Top 10 series and movies in Singapore (5 different ones each run); Disney+ publishes no Top 10 for Malaysia |
 | YouTube | `com.google.android.youtube.tv` | Your own YouTube recommendations from the last 7 days, plus one Islamic video (zikir, al-ma'thurat, …) from your watch history (needs the `YT_COOKIES` secret) |
 | unifi TV | `com.tm.unifitv.tv` | What's on now on your channels, from unifi TV's programme guide |
 | RTMKlik | `my.gov.rtm.tv` | RTMKlik's special live channels (Saluran Khas), Sukan+, and what's on TV1 and TV2 now |
@@ -25,7 +26,7 @@ Run workflow). Point Tigris at:
 https://raw.githubusercontent.com/mankidal19/tigris-top-shelf/main/shelf.json
 ```
 
-Netflix and Prime Video need nothing. YouTube needs the repo secret **`YT_COOKIES`**: the
+Netflix, Prime Video and Disney+ need nothing. YouTube needs the repo secret **`YT_COOKIES`**: the
 `youtube.com` cookies of a signed-in browser, in Netscape `cookies.txt` format. The workflow writes
 it to a private temp file for the run only. Without the secret, YouTube is left out.
 
@@ -151,6 +152,12 @@ to change it:
   Viu gives them. The page carries its rows as JSON, so it is one ordinary page fetch. Viu only
   serves the page to Malaysian connections, so this works from a computer in Malaysia but not on
   GitHub's servers; the feed uses Viu Scene instead.
+- `{"disneyplus_top10": "sg", "titles": "my"}`: the "Top 10 Series" and "Top 10 Movies" of the day on
+  [Disney+'s public page](https://www.disneyplus.com/en-sg) for that country, drawn at random. Its
+  Malaysian page has no Top 10, so Singapore's stands in, and the cards say so. Each title's wide art,
+  genres and synopsis come from its page for the `titles` country, and titles without a page there are
+  left out; having one doesn't prove the title streams there. No login; the pages carry their content
+  as JSON. One page fetch per run, plus one for each title not yet in `image_cache.json`.
 - `{"rtmklik": {"max_specials": 2, "channels": ["Sukan+"], "guide": {"unifi": ["TV1", "TV2"]}}}`:
   RTMKlik's special live channels (Saluran Khas, e.g. MotoGP or election coverage) with RTM's own
   banners, then a card for each channel named (RTMKlik publishes no schedule, so these say only
@@ -172,9 +179,9 @@ to change it:
   programme is looked up once rather than on every run.
 - Pictures are wide (1280×720 or larger) wherever the source has them; the shelf crops posters
   badly.
-- The streaming apps (Netflix, Prime Video, YouTube, Viu) don't show the same cards twice in a
+- The streaming apps (Netflix, Prime Video, Disney+, YouTube, Viu) don't show the same cards twice in a
   row while their source has others: each picks from more than 5 (TVmaze's 10 nearest releases,
-  the whole Top 10, YouTube's 30 recommendations, Viu's 10 trending shows) and takes
+  the whole Top 10, Disney+'s two Top 10s, YouTube's 30 recommendations, Viu's 10 trending shows) and takes
   last run's cards only to fill up. The live-TV apps (unifi TV, RTMKlik) always show what's on.
   The half-hourly live-TV runs leave the streaming apps alone, so they change every 2 hours.
 - An app whose source fails keeps its previous cards, so a hiccup doesn't empty the shelf.
@@ -183,7 +190,7 @@ to change it:
   the card's title and details and, where the source has them, its genres and description: TVmaze's
   genres and summary (Netflix, Prime Video, and tvN/AXN/K Plus on unifi TV), AniList's genres and
   tags such as "Boys' Love" or "LGBTQ+ Themes" (Animax), the unifi TV guide's own genres and
-  descriptions, and Viu's and RTMKlik's synopses. A YouTube video that is a show's trailer or
+  descriptions, Disney+'s genres and synopses, and Viu's and RTMKlik's synopses. A YouTube video that is a show's trailer or
   episode ("Show Name | Official Trailer | Crunchyroll") is also checked against that show's AniList
   and TVmaze genres and tags; other YouTube videos only have their title and channel to go on. Previous cards kept after a failure are checked again too.
   The `kissing` group (kiss, ciuman, cium, kucup, …) leaves out videos whose title says so.

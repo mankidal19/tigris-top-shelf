@@ -20,6 +20,10 @@
     "com.amazon.amazonvideo.livingroom": {
       "tvmaze": "Prime Video"
     },
+    "com.disney.disneyplus": {
+      "disneyplus_top10": "sg",
+      "titles": "my"
+    },
     "com.google.android.youtube.tv": {
       "youtube": "recommended",
       "max_age_days": 7,

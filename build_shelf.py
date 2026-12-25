@@ -20,6 +20,9 @@ that app's tile is focused in the first row. Sources (config.json):
   {"viuscene": "malaysia"}  Viu's Top 10 trending shows in that country, from Viu Scene (Viu's own
                             site, which unlike Viu's home page serves any country), with Viu's
                             1920x1080 covers; shows from Viu Scene's latest articles fill up
+  {"disneyplus_top10": "sg"} a random handful of Disney+'s daily Top 10 series and movies on its public
+                            page for that country, with each title's art, genres and synopsis from
+                            its page for "titles" ("my"); Disney+ publishes no Top 10 for Malaysia
   {"rtmklik": {...}}        RTMKlik: its special live channels (Saluran Khas), chosen channel cards
                             (RTMKlik publishes no schedule) and, from the unifi TV guide, what's on
                             TV1/TV2 now
@@ -957,6 +960,80 @@ def viuscene_cards(source):
     return cards
 
 
+# ---- Disney+ ---------------------------------------------------------------------------------
+
+DISNEYPLUS = "https://www.disneyplus.com/en-{country}"
+DISNEYPLUS_IMAGE = "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/{id}/compose?format=jpeg&width=1280"
+
+
+def disneyplus_page(country, path=""):
+    """The blocks of one of Disney+'s public pages, which carry their content as JSON."""
+    url = DISNEYPLUS.format(country=country) + path
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (" + UA + ")", "Accept-Language": "en"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        page = r.read().decode("utf-8", "replace")
+        if f"/en-{country}" not in r.url:  # sent to another country's page
+            raise RuntimeError(f"{url} led to {r.url}")
+    found = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+    if not found:
+        raise RuntimeError(f"no page data at {url}")
+    return json.loads(found.group(1))["props"]["pageProps"]["stitchDocument"]["mainContent"] or []
+
+
+def disneyplus_top10(country):
+    """The Top 10 rows, as (entity id, title, rank, "series" or "movies")."""
+    out = []
+    for block in disneyplus_page(country):
+        for row in block.get("children") or [] if isinstance(block, dict) else []:
+            cards = row.get("children") if isinstance(row, dict) else None
+            cards = [c for c in cards if isinstance(c, dict) and c.get("_type") == "TopRankedCard"] \
+                if isinstance(cards, list) else []
+            kind = "movies" if "movies" in json.dumps(row.get("title")).lower() else "series" if cards else None
+            for rank, card in enumerate(cards, 1):
+                entity = re.search(r"/browse/(entity-[0-9a-f-]+)", card.get("url") or "")
+                if entity and card.get("title"):
+                    out.append((entity.group(1), " ".join(card["title"].split()), rank, kind))
+    if not out:
+        raise RuntimeError(f"no Top 10 on Disney+'s page for {country!r}")
+    return out
+
+
+def disneyplus_title(country, entity):
+    """A title's wide art (without its name on it), genres and synopses; None when Disney+ has no
+    page or no art for it in [country]."""
+    try:
+        blocks = disneyplus_page(country, f"/browse/{entity}")
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise
+    hero = next((b for b in blocks if b.get("_type") == "DetailEntityHero"), {})
+    details = next((b for b in blocks if b.get("_type") == "MediaDetails"), {})
+    art = ((hero.get("backgroundImage") or {}).get("defaultImage") or {}).get("ripcutId")
+    if not art:
+        return None
+    return {"image": DISNEYPLUS_IMAGE.format(id=art), "genres": hero.get("genres") or details.get("genres") or [],
+            "about": " ".join(t for t in (hero.get("synopsisText"), details.get("summary")) if t)}
+
+
+def disneyplus_cards(source):
+    """The country's Top 10 series and movies in a random order, for rotate(). Title pages are
+    remembered like pictures, so a run mostly fetches the one Top 10 page."""
+    country, titles = source["disneyplus_top10"], source.get("titles", "my")
+    label = source.get("label", f"Top 10 in {COUNTRIES.get(country.upper(), country.upper())}")
+    pool = []
+    for entity, title, rank, kind in disneyplus_top10(country):
+        if not allowed(title):
+            continue
+        info = cached(f"disneyplus|{titles}|{entity}", lambda: disneyplus_title(titles, entity))
+        if not info or not allowed(title, " ".join(info["genres"]), info["about"],
+                                   about("series", title) if kind == "series" else ""):
+            continue
+        meta = " · ".join(p for p in ("Disney+", f"#{rank} in {kind}", ", ".join(info["genres"][:2])) if p)
+        pool.append({"title": title[:120], "meta": meta[:180], "image": info["image"], "source": label})
+    return random.sample(pool, len(pool))
+
+
 # ---- RTMKlik --------------------------------------------------------------------------------
 
 # The content API and image server RTMKlik's TV app reads (rtmklik.rtm.gov.my itself refuses scripts).
@@ -1082,6 +1159,8 @@ def main():
             elif "viu" in source:
                 cards = [dict(c, source=source.get("label", "Top 10 on Viu"))
                          for c in rotate(viu_cards(source["viu"], source.get("row", "Top 10")), before)]
+            elif "disneyplus_top10" in source:
+                cards = rotate(disneyplus_cards(source), before)
             elif "rtmklik" in source:
                 cards = [dict({"source": source.get("label", "On RTMKlik")}, **c) for c in rtmklik_cards(source["rtmklik"], cookies)]
             elif "unifi" in source:
