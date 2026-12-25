@@ -22,7 +22,11 @@
     },
     "com.disney.disneyplus": {
       "disneyplus_top10": "sg",
-      "titles": "my"
+      "titles": "my",
+      "rows": {
+        "hulu": ["New to Hulu", "Featured"],
+        "page-4c4b78ed-4a17-43eb-8221-14a3959e4517": ["Featured"]
+      }
     },
     "com.google.android.youtube.tv": {
       "youtube": "recommended",

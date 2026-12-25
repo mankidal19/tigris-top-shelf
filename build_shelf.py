@@ -22,7 +22,8 @@ that app's tile is focused in the first row. Sources (config.json):
                             1920x1080 covers; shows from Viu Scene's latest articles fill up
   {"disneyplus_top10": "sg"} a random handful of Disney+'s daily Top 10 series and movies on its public
                             page for that country, with each title's art, genres and synopsis from
-                            its page for "titles" ("my"); Disney+ publishes no Top 10 for Malaysia
+                            its page for "titles" ("my"); Disney+ publishes no Top 10 for Malaysia.
+                            Mixed with the new and featured "rows" of the "titles" country's pages
   {"rtmklik": {...}}        RTMKlik: its special live channels (Saluran Khas), chosen channel cards
                             (RTMKlik publishes no schedule) and, from the unifi TV guide, what's on
                             TV1/TV2 now
@@ -44,6 +45,7 @@ source fails keeps the cards it had in the previous output. Standard library plu
 import argparse
 import datetime as dt
 import html
+import itertools
 import json
 import os
 import pathlib
@@ -1013,25 +1015,76 @@ def disneyplus_title(country, entity):
     if not art:
         return None
     return {"image": DISNEYPLUS_IMAGE.format(id=art), "genres": hero.get("genres") or details.get("genres") or [],
+            "series": bool(hero.get("seasonsAvailable")),
             "about": " ".join(t for t in (hero.get("synopsisText"), details.get("summary")) if t)}
 
 
-def disneyplus_cards(source):
-    """The country's Top 10 series and movies in a random order, for rotate(). Title pages are
-    remembered like pictures, so a run mostly fetches the one Top 10 page."""
+def disneyplus_rows(country, page, names):
+    """The titles of the rows called [names] on one of Disney+'s browse pages ("hulu", "page-..."),
+    as (entity id, title, row name)."""
+    wanted, out = {norm(n): n for n in names}, []
+
+    def walk(o):
+        if isinstance(o, list):
+            for x in o:
+                walk(x)
+        elif isinstance(o, dict):
+            heading = o.get("title")
+            heading = heading.get("children") if isinstance(heading, dict) else None
+            if o.get("_type") == "Slider" and isinstance(heading, str):
+                name = wanted.pop(norm(heading), None)
+                for item in (o.get("children") or []) if name else []:
+                    for card in item.get("children") or []:
+                        entity = re.search(r"/browse/(entity-[0-9a-f-]+)", card.get("url") or "")
+                        if entity and card.get("title"):
+                            out.append((entity.group(1), " ".join(card["title"].split()), name))
+                return
+            for x in o.values():
+                walk(x)
+
+    walk(disneyplus_page(country, f"/browse/{page}"))
+    for name in wanted.values():
+        log(f"Disney+: no row called {name!r} on {page}")
+    return out
+
+
+def disneyplus_cards(source, before=None):
+    """The country's Top 10 series and movies alternating with the new and featured titles of the
+    "titles" country's own pages ("rows"), each in a random order with those on the previous shelf
+    [before] last, for rotate(): so every shelf mixes both. Title pages are remembered like pictures, so a run mostly fetches just the lists."""
     country, titles = source["disneyplus_top10"], source.get("titles", "my")
-    label = source.get("label", f"Top 10 in {COUNTRIES.get(country.upper(), country.upper())}")
-    pool = []
-    for entity, title, rank, kind in disneyplus_top10(country):
-        if not allowed(title):
-            continue
-        info = cached(f"disneyplus|{titles}|{entity}", lambda: disneyplus_title(titles, entity))
-        if not info or not allowed(title, " ".join(info["genres"]), info["about"],
-                                   about("series", title) if kind == "series" else ""):
-            continue
-        meta = " · ".join(p for p in ("Disney+", f"#{rank} in {kind}", ", ".join(info["genres"][:2])) if p)
-        pool.append({"title": title[:120], "meta": meta[:180], "image": info["image"], "source": label})
-    return random.sample(pool, len(pool))
+    top_label = source.get("label", f"Top 10 in {COUNTRIES.get(country.upper(), country.upper())}")
+    top, rows = [], []  # (entity, title, what the details say, source label)
+    try:
+        top = [(entity, title, f"#{rank} in {kind}", top_label)
+               for entity, title, rank, kind in disneyplus_top10(country)]
+    except Exception as e:
+        log(f"Disney+: Top 10 failed ({e})")
+    for page, names in (source.get("rows") or {}).items():
+        try:
+            rows += [(entity, title, None, "New on Disney+" if norm(name).startswith("new") else "Featured on Disney+")
+                     for entity, title, name in disneyplus_rows(titles, page, names)]
+        except Exception as e:
+            log(f"Disney+: {page} failed ({e})")
+    pools, seen = [], set()
+    for group in (top, rows):
+        pool = []
+        for entity, title, rank, label in group:
+            if entity in seen:
+                continue
+            seen.add(entity)
+            if not allowed(title):
+                continue
+            info = cached(f"disneyplus|{titles}|{entity}", lambda: disneyplus_title(titles, entity))
+            # TVmaze has series only: a film would get those of an unrelated series of the same name.
+            series = info and info.get("series", not (rank or "").endswith("movies"))
+            if not info or not allowed(title, " ".join(info["genres"]), info["about"],
+                                       about("series", title) if series else ""):
+                continue
+            meta = " · ".join(p for p in ("Disney+", rank, ", ".join(info["genres"][:2])) if p)
+            pool.append({"title": title[:120], "meta": meta[:180], "image": info["image"], "source": label})
+        pools.append(sorted(random.sample(pool, len(pool)), key=lambda c: shown(c, before)))
+    return [c for pair in itertools.zip_longest(*pools) for c in pair if c]
 
 
 # ---- RTMKlik --------------------------------------------------------------------------------
@@ -1160,7 +1213,7 @@ def main():
                 cards = [dict(c, source=source.get("label", "Top 10 on Viu"))
                          for c in rotate(viu_cards(source["viu"], source.get("row", "Top 10")), before)]
             elif "disneyplus_top10" in source:
-                cards = rotate(disneyplus_cards(source), before)
+                cards = rotate(disneyplus_cards(source, before), before)
             elif "rtmklik" in source:
                 cards = [dict({"source": source.get("label", "On RTMKlik")}, **c) for c in rtmklik_cards(source["rtmklik"], cookies)]
             elif "unifi" in source:

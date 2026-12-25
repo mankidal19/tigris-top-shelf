@@ -9,7 +9,7 @@ Tigris shows that app's cards as a full-width slideshow.
 | Netflix | `com.netflix.ninja` | Netflix's official Top 10 shows in Malaysia (5 different ones each run), topped up with new episodes |
 | Viu | `com.vuclip.viu.tv` | Viu's Top 10 trending shows in Malaysia (5 different ones each run) with Viu's own covers, from Viu Scene. When Viu Scene fails, the newest episodes of Viu Malaysia's shows on YouTube |
 | Prime Video | `com.amazon.amazonvideo.livingroom` | New and upcoming episodes, from TVmaze |
-| Disney+ | `com.disney.disneyplus` | Disney+'s daily Top 10 series and movies in Singapore (5 different ones each run); Disney+ publishes no Top 10 for Malaysia |
+| Disney+ | `com.disney.disneyplus` | A mix, different each run: Disney+'s daily Top 10 series and movies in Singapore (it publishes none for Malaysia), and the new and featured titles on its Malaysian pages |
 | YouTube | `com.google.android.youtube.tv` | Your own YouTube recommendations from the last 7 days, plus one Islamic video (zikir, al-ma'thurat, …) from your watch history (needs the `YT_COOKIES` secret) |
 | unifi TV | `com.tm.unifitv.tv` | What's on now on your channels, from unifi TV's programme guide |
 | RTMKlik | `my.gov.rtm.tv` | RTMKlik's special live channels (Saluran Khas), Sukan+, and what's on TV1 and TV2 now |
@@ -157,7 +157,10 @@ to change it:
   Malaysian page has no Top 10, so Singapore's stands in, and the cards say so. Each title's wide art,
   genres and synopsis come from its page for the `titles` country, and titles without a page there are
   left out; having one doesn't prove the title streams there. No login; the pages carry their content
-  as JSON. One page fetch per run, plus one for each title not yet in `image_cache.json`.
+  as JSON. `"rows"` names rows of the `titles` country's browse pages (the page's address after `/browse/`:
+  `hulu`, or `page-4c4b…` for the Disney brand page), such as "New to Hulu" and "Featured"; their
+  titles alternate with the Top 10's, so each shelf has both, and either stands in when the other
+  fails. One page fetch per list each run, plus one for each title not yet in `image_cache.json`.
 - `{"rtmklik": {"max_specials": 2, "channels": ["Sukan+"], "guide": {"unifi": ["TV1", "TV2"]}}}`:
   RTMKlik's special live channels (Saluran Khas, e.g. MotoGP or election coverage) with RTM's own
   banners, then a card for each channel named (RTMKlik publishes no schedule, so these say only
@@ -181,7 +184,7 @@ to change it:
   badly.
 - The streaming apps (Netflix, Prime Video, Disney+, YouTube, Viu) don't show the same cards twice in a
   row while their source has others: each picks from more than 5 (TVmaze's 10 nearest releases,
-  the whole Top 10, Disney+'s two Top 10s, YouTube's 30 recommendations, Viu's 10 trending shows) and takes
+  the whole Top 10, Disney+'s Top 10s and rows, YouTube's 30 recommendations, Viu's 10 trending shows) and takes
   last run's cards only to fill up. The live-TV apps (unifi TV, RTMKlik) always show what's on.
   The half-hourly live-TV runs leave the streaming apps alone, so they change every 2 hours.
 - An app whose source fails keeps its previous cards, so a hiccup doesn't empty the shelf.
