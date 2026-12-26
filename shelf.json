@@ -136,15 +136,9 @@
     },
     {
       "source": "On TV now",
-      "title": "WOMEN TALK",
-      "meta": "TV3 · Now until 5:30 PM",
-      "image": "https://i.ytimg.com/vi/HbfZW9ljz_8/hq720.jpg"
-    },
-    {
-      "source": "On TV now",
-      "title": "FAY & TOM",
-      "meta": "TV9 · Now until 5:30 PM",
-      "image": "https://i.ytimg.com/vi/ZyypuwY4avQ/hqdefault.jpg"
+      "title": "BLIPPI WONDERS",
+      "meta": "TV9 · Now until 6:30 PM",
+      "image": "https://i.ytimg.com/vi/VhZ6FvLsqAQ/hq720.jpg"
     },
     {
       "source": "On TV now",
@@ -154,8 +148,14 @@
     },
     {
       "source": "On TV now",
-      "title": "2026 Rolex Grand Slam, Switzerland - Prix des Familles sponsored by Protectas",
-      "meta": "SPOTV2 · Now until 5:25 PM",
+      "title": "MY LOVE STORY WITH YAMADA-KUN AT LV999",
+      "meta": "Animax · Now until 6:40 PM",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/154965-9AwJG3nVokqG.jpg"
+    },
+    {
+      "source": "On TV now",
+      "title": "2026 Rolex Grand Slam, Switzerland - Range Rover Grand Prix",
+      "meta": "SPOTV2 · Now until 7:35 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.jpg?width=1280"
     }
   ],
@@ -174,15 +174,15 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "BERITA WILAYAH",
-      "meta": "TV1 · Now until 6:00 PM",
-      "image": "https://i.ytimg.com/vi/HiKeToreTOI/hqdefault.jpg"
+      "title": "Iqra' 2026 (Ulangan)",
+      "meta": "TV1 · Now until 6:30 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
       "source": "On RTMKlik",
-      "title": "#FYP",
-      "meta": "TV2 · Now until 5:30 PM",
-      "image": "https://i.ytimg.com/vi/J8EvtMbxx6U/hq720.jpg"
+      "title": "The Adventure Of Sonic Hedgehog",
+      "meta": "TV2 · Now until 6:30 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/907F5B90-0688-4EC2-ABEF-A69F7C842287/0-16x9.jpg?width=1280"
     }
   ],
   "com.vuclip.viu.tv": [
