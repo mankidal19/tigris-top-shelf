@@ -741,7 +741,7 @@
  },
  "about|series|cyril simply magic": {
   "url": "",
-  "at": "2026-12-24"
+  "at": "2026-12-27"
  },
  "about|series|date my friend": {
   "url": "Romance",
@@ -2259,7 +2259,7 @@
  },
  "series|cyril simply magic": {
   "url": null,
-  "at": "2026-12-24"
+  "at": "2026-12-27"
  },
  "series|danny go": {
   "url": null,
@@ -2868,6 +2868,10 @@
  "sports|2026 wtcs abu dhabi women s and men s race": {
   "url": null,
   "at": "2026-12-05"
+ },
+ "sports|a league men 26 27 mw 10 adelaide united vs central coast mariners": {
+  "url": "https://r2.thesportsdb.com/images/media/event/thumb/a5jdxk1700302213.jpg",
+  "at": "2026-12-27"
  },
  "sports|a league men 26 27 mw 10 melbourne city fc vs auckland fc": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/y7hb2f1547476364.jpg",
@@ -3789,6 +3793,10 @@
   "url": null,
   "at": "2026-12-25"
  },
+ "sports|lfctv review show tottenham": {
+  "url": null,
+  "at": "2026-12-27"
+ },
  "sports|ligier european series portimao race 2": {
   "url": null,
   "at": "2026-12-18"
@@ -4424,6 +4432,10 @@
  "sports|uefa women s champions league man city vs austria wien md6 l": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/r4805d1784729827.jpg",
   "at": "2026-12-16"
+ },
+ "sports|uefa women s champions league psg vs juventus md6": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/r4805d1784729827.jpg",
+  "at": "2026-12-27"
  },
  "sports|uefa women s champions league roma vs real madrid md6 l": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/r4805d1784729827.jpg",
@@ -5377,6 +5389,10 @@
   "url": "https://i.ytimg.com/vi/3LkGFTsr-JA/hq720.jpg",
   "at": "2026-12-11"
  },
+ "youtube|tv3|the making of doa yang terlindung 2": {
+  "url": null,
+  "at": "2026-12-27"
+ },
  "youtube|tv3|ultraman teo 2026": {
   "url": "https://i.ytimg.com/vi/O_qzmQ7LH5g/hq720.jpg",
   "at": "2026-12-26"
@@ -5604,6 +5620,10 @@
  "youtube|tv9|tulus cinta": {
   "url": null,
   "at": "2026-11-29"
+ },
+ "youtube|tv9|ultraman teo 2026": {
+  "url": "https://i.ytimg.com/vi/O_qzmQ7LH5g/hq720.jpg",
+  "at": "2026-12-27"
  },
  "ytcat|-4EfKOl0RTk": {
   "url": "Science & Technology",
