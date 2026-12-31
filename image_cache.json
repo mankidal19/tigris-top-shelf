@@ -2901,7 +2901,7 @@
  },
  "sports|2026 fia gt world cup macau main race": {
   "url": null,
-  "at": "2026-12-05"
+  "at": "2026-12-31"
  },
  "sports|2026 fia tcr world tour macau round 19 race": {
   "url": null,
@@ -2954,6 +2954,10 @@
  "sports|2026 let hulencourt women s open day 4": {
   "url": null,
   "at": "2026-12-14"
+ },
+ "sports|2026 let investec south african women s open day 4": {
+  "url": null,
+  "at": "2026-12-31"
  },
  "sports|2026 let pif saudi ladies international day 4": {
   "url": null,
@@ -3174,6 +3178,10 @@
  "sports|afcon qualifiers algeria vs togo": {
   "url": null,
   "at": "2026-12-29"
+ },
+ "sports|afcon qualifiers burundi vs zambia": {
+  "url": null,
+  "at": "2026-12-31"
  },
  "sports|afcon qualifiers malawi vs egypt": {
   "url": null,
@@ -3531,6 +3539,10 @@
   "url": null,
   "at": "2026-12-04"
  },
+ "sports|fip tour finals tarragona qf day": {
+  "url": null,
+  "at": "2026-12-31"
+ },
  "sports|fip world cup argentina vs italy day 5 sf men match 1": {
   "url": null,
   "at": "2026-12-23"
@@ -3830,6 +3842,10 @@
  "sports|laliga fc futures arsenal vs inter": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
   "at": "2026-12-30"
+ },
+ "sports|laliga fc futures barcelona vs espanyol": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
+  "at": "2026-12-31"
  },
  "sports|laliga fc futures flamengo vs inter": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
@@ -5125,7 +5141,7 @@
  },
  "youtube|tv1|terowong rahsia melaka": {
   "url": null,
-  "at": "2026-12-23"
+  "at": "2026-12-31"
  },
  "youtube|tv1|terowong rahsia melaka ulangan": {
   "url": null,
@@ -5738,6 +5754,10 @@
  "youtube|tv9|kool 101 tv9 2026": {
   "url": null,
   "at": "2026-12-30"
+ },
+ "youtube|tv9|mantera anjasmoro": {
+  "url": "https://i.ytimg.com/vi/3pEAQKHj9Zs/hqdefault.jpg",
+  "at": "2026-12-31"
  },
  "youtube|tv9|maya mira": {
   "url": null,
