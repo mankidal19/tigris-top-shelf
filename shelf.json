@@ -1,33 +1,33 @@
 {
   "com.netflix.ninja": [
     {
-      "title": "Emily in Paris",
-      "meta": "Netflix · #4 in TV · New this week",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/276/690397.jpg",
-      "source": "Top 10 in Malaysia"
-    },
-    {
-      "title": "High Korea: Under the Influence",
-      "meta": "Netflix · S1 · 7 episodes · Out Tue 29 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/659/1649267.jpg",
+      "title": "The Great Indian Kapil Show",
+      "meta": "Netflix · S5 E14 · Out Sat 26 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/659/1648671.jpg",
       "source": "New on Netflix"
     },
     {
-      "title": "Åremorden",
-      "meta": "Netflix · S2 · 6 episodes · Out Sun 27 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/659/1649276.jpg",
+      "title": "Tantara",
+      "meta": "Netflix · S1 · 7 episodes · Out Fri 25 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/659/1648644.jpg",
       "source": "New on Netflix"
     },
     {
-      "title": "Too Hot to Handle: Italia",
-      "meta": "Netflix · S2 · 8 episodes · Coming Fri 1 Jan",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/588/1471520.jpg",
+      "title": "Secreto Millonario",
+      "meta": "Netflix · S1 · 2 episodes · Out Fri 25 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/659/1648637.jpg",
       "source": "New on Netflix"
     },
     {
-      "title": "WWE Monday Night RAW",
-      "meta": "Netflix · S34 E1 · Coming Mon 4 Jan",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/222/556828.jpg",
+      "title": "Midnight Diner: Tokyo Stories",
+      "meta": "Netflix · S3 E10 · Out Wed 23 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/219/549746.jpg",
+      "source": "New on Netflix"
+    },
+    {
+      "title": "Allegedly with Ellison Barber",
+      "meta": "Netflix · S1 E35 · Out Wed 23 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/641/1603343.jpg",
       "source": "New on Netflix"
     }
   ],
@@ -39,124 +39,124 @@
       "source": "New on Prime Video"
     },
     {
-      "title": "Beast Games",
-      "meta": "Prime Video · S3 · 2 episodes · Coming Wed 6 Jan",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/553/1382555.jpg",
+      "title": "LOL: Qui rira le dernier?",
+      "meta": "Prime Video · S5 E1 · Coming Fri 1 Jan",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/439/1099935.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "Maxton Hall",
-      "meta": "Prime Video · S3 · 2 episodes · Out Wed 23 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/659/1648033.jpg",
+      "title": "Eşref Tek",
+      "meta": "Prime Video · S1 E2 · Out Tue 22 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/659/1647867.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "A Tale of the Secret Saint",
-      "meta": "Prime Video · S1 E13 · Out Sat 19 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/641/1602819.jpg",
+      "title": "LOL: Si te ríes, pierdes",
+      "meta": "Prime Video · S3 · 4 episodes · Out Fri 18 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/659/1648205.jpg",
       "source": "New on Prime Video"
     },
     {
-      "title": "Call Me Bae",
-      "meta": "Prime Video · S2 · 8 episodes · Out Thu 17 Dec",
-      "image": "https://static.tvmaze.com/uploads/images/original_untouched/658/1645977.jpg",
+      "title": "The Chosen",
+      "meta": "Prime Video · Out Mon 14 Dec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/383/958755.jpg",
       "source": "New on Prime Video"
     }
   ],
   "com.disney.disneyplus": [
     {
-      "title": "The Fantastic Four: First Steps",
-      "meta": "Disney+ · #6 in movies · Super Heroes, Action and Adventure",
-      "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019a52a8-e6b9-7c79-bef5-bf6f611c8e78/compose?format=jpeg&width=1280",
+      "title": "Animal Oddballs",
+      "meta": "Disney+ · #5 in series · Comedy, Animals & Nature",
+      "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019fb42f-6e47-7574-ab7a-08e7b2917f98/compose?format=jpeg&width=1280",
       "source": "Top 10 in Singapore"
     },
     {
-      "title": "EMERGENCY ROOM 24 HOURS",
-      "meta": "Disney+ · Drama, Medical",
-      "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a29bb5-03ae-7a43-877e-a574112f725a/compose?format=jpeg&width=1280",
+      "title": "Iconic",
+      "meta": "Disney+ · Docuseries",
+      "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1c6bf-8f4f-748b-afde-993490592c70/compose?format=jpeg&width=1280",
       "source": "New on Disney+"
     },
     {
-      "title": "Abbott Elementary",
-      "meta": "Disney+ · #9 in series · Comedy",
-      "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/e2719b8e-8f81-4930-bc19-51d12cb0755b/compose?format=jpeg&width=1280",
+      "title": "Avengers Endgame: Encore",
+      "meta": "Disney+ · #2 in movies · Super Heroes, Action and Adventure",
+      "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a037b3-3b6a-7b4c-88b4-61d965fcd570/compose?format=jpeg&width=1280",
       "source": "Top 10 in Singapore"
     },
     {
-      "title": "Taming the Husband",
-      "meta": "Disney+ · Drama, Romance",
-      "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1ceb7-06c5-7d07-9364-7f9f9bdd23f0/compose?format=jpeg&width=1280",
-      "source": "Featured on Disney+"
+      "title": "Syurga itu Bukan Mudah",
+      "meta": "Disney+ · Drama, Soap Operas",
+      "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019ff3d0-866d-7c1d-bd53-4e20324171d5/compose?format=jpeg&width=1280",
+      "source": "Malaysian Movies and Series"
     },
     {
-      "title": "Captain America: Civil War",
-      "meta": "Disney+ · #9 in movies · Super Heroes, Action and Adventure",
-      "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/11fa0cd6-58d8-49d3-8630-cf7953afcb22/compose?format=jpeg&width=1280",
+      "title": "9-1-1",
+      "meta": "Disney+ · #10 in series · Drama, Procedural",
+      "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1df2c1fd-f52f-41d8-b6b2-29c32107af55/compose?format=jpeg&width=1280",
       "source": "Top 10 in Singapore"
     }
   ],
   "com.google.android.youtube.tv": [
     {
-      "title": "Ustaz Khairul Anuar Basri • Al-Ma'thurat As-Sughra (Bacaan Pagi) ᴴᴰ | المأثورات الصغرى",
-      "meta": "YouTube · 27 min",
-      "image": "https://i.ytimg.com/vi/jf7-Fk6qIYI/hq720.jpg",
-      "source": "Watched before"
-    },
-    {
-      "title": "[2026 MBC 방송연예대상] 소연(SOYEON) X 기안84의 축하공연! ＜퇴사할게여＞♬, MBC 261229 방송",
-      "meta": "YouTube · MBCentertainment · 4 min",
-      "image": "https://i.ytimg.com/vi/4mcaQquALkA/hq720.jpg",
-      "source": "Recommended for you"
-    },
-    {
-      "title": "The Secret Behind China’s Impossibly Cheap Tech",
-      "meta": "YouTube · Mrwhosetheboss · 28 min",
-      "image": "https://i.ytimg.com/vi/teAo0VKibww/hq720.jpg",
-      "source": "Recommended for you"
-    },
-    {
-      "title": "ALPHA DRIVE ONE - Replay (Original song: SHINee) [2026 Music Bank Global Festival IN JAPAN DAY 1]...",
+      "title": "RESCENE Woni, Minami - Ban-chan-ga (Taeyeon Ver.) [2026 Music Bank Global Festival IN JAPAN DAY2]...",
       "meta": "YouTube · KBS Kpop · 3 min",
-      "image": "https://i.ytimg.com/vi/f_dpW17DFr4/hq720.jpg",
+      "image": "https://i.ytimg.com/vi/OAbBMiM-k9s/hq720.jpg",
       "source": "Recommended for you"
     },
     {
-      "title": "TRAILER PERTAMA HAJAT ALI | DI PAWAGAM 7 JANUARI 2027",
-      "meta": "YouTube · Primeworks Studios - Film · 2 min",
-      "image": "https://i.ytimg.com/vi/wobVEJlk1qo/hq720.jpg",
+      "title": "SHINee - Note + Sherlock•셜록 (Clue + Note) + Lucifer + View + Atmos + 누난 너무 예뻐 (Replay)🎵",
+      "meta": "YouTube · SBS Entertainment · 11 min",
+      "image": "https://i.ytimg.com/vi/4VSC8xYXbpQ/hq720.jpg",
       "source": "Recommended for you"
+    },
+    {
+      "title": "Brown Eyed Girls 'Abracadabra' 4K (2026 New Performance ver.)",
+      "meta": "YouTube · 가족같은 브아걸 · 3 min",
+      "image": "https://i.ytimg.com/vi/21qZxUBnEjo/hq720.jpg",
+      "source": "Recommended for you"
+    },
+    {
+      "title": "OnePlus 16 Review But I Respect Your Time",
+      "meta": "YouTube · Marques Brownlee · 8 min",
+      "image": "https://i.ytimg.com/vi/UuPoIBXOttw/hq720.jpg",
+      "source": "Recommended for you"
+    },
+    {
+      "title": "AL-MA'THURAT AS-SUGHRA (Zikir Pagi) oleh Hazamin INTEAM | المأثورات الصغرى",
+      "meta": "YouTube · 22 min",
+      "image": "https://i.ytimg.com/vi/yV0FYjFnBF0/hq720.jpg",
+      "source": "Watched before"
     }
   ],
   "com.tm.unifitv.tv": [
     {
       "source": "On TV now",
-      "title": "DOA YANG TERLINDUNG 2",
-      "meta": "TV3 · Now until 8:00 PM",
-      "image": "https://i.ytimg.com/vi/AxC0NMQCkRY/hq720.jpg"
+      "title": "BULETIN UTAMA (2026/2027)",
+      "meta": "TV3 · Now until 9:00 PM",
+      "image": "https://i.ytimg.com/vi/c-d2zAoku6E/hq720.jpg"
     },
     {
       "source": "On TV now",
-      "title": "BULETIN TV9 2026/2027",
-      "meta": "TV9 · Now until 7:50 PM",
-      "image": "https://i.ytimg.com/vi/K2EvxcF6Nc0/hq720.jpg"
+      "title": "PERISIK CINTA TAK DIUNDANG",
+      "meta": "TV9 · Now until 8:40 PM",
+      "image": "https://i.ytimg.com/vi/PtrFbziy5GY/hq720.jpg"
     },
     {
       "source": "On TV now",
-      "title": "Fresh Off the Sea 3",
-      "meta": "tvN HD · Now until 7:45 PM",
+      "title": "Walking Through The Village",
+      "meta": "tvN HD · Now until 9:05 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/E81EA250-61A3-4778-9E6D-4648A2E391A1/0-16x9.jpg?width=1280"
     },
     {
       "source": "On TV now",
-      "title": "ONE PIECE: MARINEFORD ARC",
-      "meta": "Animax · Now until 7:40 PM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/D40AFC4A-BD3D-46B2-B1F4-78B483796A2A/0-16x9.jpg?width=1280"
+      "title": "UNNAMED MEMORY",
+      "meta": "Animax · Now until 8:40 PM",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/158709-ZGCammGG4F9a.jpg"
     },
     {
       "source": "On TV now",
-      "title": "A-League Men 26/27 MW 10 - Melbourne Victory vs Wellington Phoenix",
-      "meta": "SPOTV · Now until 8:00 PM",
-      "image": "https://r2.thesportsdb.com/images/media/event/thumb/qhz91c1700302179.jpg"
+      "title": "2026 Supercars: Season Highlights",
+      "meta": "SPOTV · Now until 9:50 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/75E45C13-621B-44EB-86F1-35C8C3DCB7E1/0-16x9.jpg?width=1280"
     }
   ],
   "my.gov.rtm.tv": [
@@ -174,47 +174,47 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "Buang Segala Tentang Dia (Ulangan)",
-      "meta": "TV1 · Now until 7:50 PM",
+      "title": "Siaran Langsung: Ucapan Amanat Tahun Baharu 2027",
+      "meta": "TV1 · Now until 8:30 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
       "source": "On RTMKlik",
-      "title": "BERITA TAMIL",
-      "meta": "TV2 · Now until 8:00 PM",
-      "image": "https://i.ytimg.com/vi/TekL3OKEIF0/hqdefault.jpg"
+      "title": "Angin Syurga",
+      "meta": "TV2 · Now until 9:00 PM",
+      "image": "https://i.ytimg.com/vi/H7erWIrPJ7I/hqdefault.jpg"
     }
   ],
   "com.vuclip.viu.tv": [
     {
-      "title": "Running Man (2026)",
-      "meta": "Viu · #3 trending in Malaysia",
-      "image": "https://prod-images.viu.com/617743966/78ea26f138eae0e1eb0dfd72d07efad90216f581?im=Resize,width=1280",
+      "title": "Wali Dalam Tangisan",
+      "meta": "Viu · #1 trending in Malaysia",
+      "image": "https://prod-images.viu.com/3728650868/d4a3251afb48290b3cd150bed36a658eb3700305?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Abang Imam Minah Skuter",
-      "meta": "Viu · #7 trending in Malaysia",
-      "image": "https://prod-images.viu.com/2206944558/4577d4a7bf78e18641458f2f62e45c6738b52b92?im=Resize,width=1280",
+      "title": "Good Partner 2",
+      "meta": "Viu · #2 trending in Malaysia",
+      "image": "https://prod-images.viu.com/1526870793/f9053745d62e4cdac6437656f29d1839ca1d72d9?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "The Hidden Hand (Dia Perempuan Sialan)",
-      "meta": "Viu · #9 trending in Malaysia",
-      "image": "https://prod-images.viu.com/4112872894/70072b138b2c583b98355e629c9f9fe44ca476f3?im=Resize,width=1280",
+      "title": "Cinta Dalam Sekam",
+      "meta": "Viu · #5 trending in Malaysia",
+      "image": "https://prod-images.viu.com/2786942835/da20c8298983929301a80cccc8fc57aa29f326df?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "Bayangan Dendam",
-      "meta": "Viu · #10 trending in Malaysia",
-      "image": "https://prod-images.viu.com/2187216814/2d2dd8da5a6cf351940dbbb8bed3464df83d0d17?im=Resize,width=1280",
+      "title": "Good Partner",
+      "meta": "Viu · #6 trending in Malaysia",
+      "image": "https://prod-images.viu.com/1251043507/18fd0bcf7632946ea635c2e7afa4689bda632235?im=Resize,width=1280",
       "source": "Trending in Malaysia"
     },
     {
-      "title": "One of a Kind Romance",
-      "meta": "Viu · Viu Original · New on Viu Scene",
-      "image": "https://www.viu.com/ott/viuscene/wp-content/uploads/2026/12/feauture-image-Joy-Park-Soo-Yeong-as-Kong-Yu-Il-Kim-Hyun-Jin-as-Tak-Mu-I-One-of-a-Kind-Romance-ep10-kdrama-rom-com-viu-original.jpg",
-      "source": "New on Viu"
+      "title": "Seadanya Kita",
+      "meta": "Viu · #8 trending in Malaysia",
+      "image": "https://prod-images.viu.com/2527637183/deb85e2e177f30142420afa5c6f5356402f292b8?im=Resize,width=1280",
+      "source": "Trending in Malaysia"
     }
   ]
 }
