@@ -763,6 +763,10 @@
   "url": "",
   "at": "2026-12-30"
  },
+ "about|series|cia": {
+  "url": "Drama Crime   CIA  centers on two unlikely partners — a fast-talking, rule-breaking loose cannon CIA case officer, and a by-the-book, seasoned and smart FBI agent who believes in the rule of law. When this odd couple are assigned to work out of CIA's New York Station, they must learn to work together to investigate cases and criminals posing threats on U.S. soil, finding that their differences may actually be their strength.",
+  "at": "2026-12-31"
+ },
  "about|series|cinta dalam sekam": {
   "url": "",
   "at": "2026-12-30"
@@ -1254,6 +1258,10 @@
  "about|series|show champion": {
   "url": "",
   "at": "2026-12-26"
+ },
+ "about|series|signal": {
+  "url": "Crime Thriller Mystery  Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+  "at": "2026-12-31"
  },
  "about|series|sins roses season 2 g ller ve g nahlar": {
   "url": "",
@@ -2399,6 +2407,10 @@
   "url": null,
   "at": "2026-12-30"
  },
+ "series|cia": {
+  "url": "https://static.tvmaze.com/uploads/images/original_untouched/599/1497561.jpg",
+  "at": "2026-12-31"
+ },
  "series|coroner": {
   "url": "https://static.tvmaze.com/uploads/images/original_untouched/179/448552.jpg",
   "at": "2026-12-02"
@@ -2586,6 +2598,10 @@
  "series|show champion": {
   "url": null,
   "at": "2026-12-26"
+ },
+ "series|signal": {
+  "url": "https://static.tvmaze.com/uploads/images/original_untouched/220/551561.jpg",
+  "at": "2026-12-31"
  },
  "series|sixth sense b side": {
   "url": null,
@@ -3935,6 +3951,10 @@
   "url": null,
   "at": "2026-12-16"
  },
+ "sports|lfctv aston villa vs liverpool": {
+  "url": "https://r2.thesportsdb.com/images/media/event/thumb/dv3pia1787740866.jpg",
+  "at": "2026-12-31"
+ },
  "sports|lfctv hull vs liverpool": {
   "url": null,
   "at": "2026-12-27"
@@ -4931,6 +4951,10 @@
   "url": null,
   "at": "2026-12-16"
  },
+ "youtube|tv1|forum perdana ehwal islam 2026": {
+  "url": "https://i.ytimg.com/vi/suuPpRhAOnw/hq720.jpg",
+  "at": "2026-12-31"
+ },
  "youtube|tv1|hercules": {
   "url": "https://i.ytimg.com/vi/_unAqlbNQCQ/hqdefault.jpg",
   "at": "2026-12-26"
@@ -5367,6 +5391,10 @@
   "url": null,
   "at": "2026-12-10"
  },
+ "youtube|tv2|the lord of the rings the two towers": {
+  "url": "https://i.ytimg.com/vi/Q1CCtlJ_oSI/hq720.jpg",
+  "at": "2026-12-31"
+ },
  "youtube|tv2|touching the greater bay area": {
   "url": null,
   "at": "2026-12-26"
@@ -5549,7 +5577,7 @@
  },
  "youtube|tv3|melodi jul dec 2026": {
   "url": null,
-  "at": "2026-12-13"
+  "at": "2026-12-31"
  },
  "youtube|tv3|misteri wan peah": {
   "url": "https://i.ytimg.com/vi/V7qAZ30rlxk/hq720.jpg",
@@ -5690,6 +5718,10 @@
  "youtube|tv9|ibulah ibu u": {
   "url": null,
   "at": "2026-12-17"
+ },
+ "youtube|tv9|jiwa the telemovie": {
+  "url": "https://i.ytimg.com/vi/W_UojQkHGqw/hq720.jpg",
+  "at": "2026-12-31"
  },
  "youtube|tv9|kak marr": {
   "url": "https://i.ytimg.com/vi/xPzcPezFUfU/hqdefault.jpg",
