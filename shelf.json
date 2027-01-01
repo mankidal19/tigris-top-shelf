@@ -136,12 +136,6 @@
     },
     {
       "source": "On TV now",
-      "title": "BACAAN AL-QURAN 2014",
-      "meta": "TV3 · Now until 5:30 AM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/AED0C736-D2D2-4E97-B2F6-4FF4A0ACE765/0-16x9.jpg?width=1280"
-    },
-    {
-      "source": "On TV now",
       "title": "MY #QURANTIME 2.0",
       "meta": "TV9 · Now until 6:00 AM",
       "image": "https://i.ytimg.com/vi/zRIgX3HhQR8/hq720.jpg"
@@ -155,8 +149,14 @@
     {
       "source": "On TV now",
       "title": "MAGIC MAKER: HOW TO MAKE MAGIC IN ANOTHER WORLD",
-      "meta": "Animax · Now until 5:40 AM",
+      "meta": "Animax · Now until 6:10 AM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/D40AFC4A-BD3D-46B2-B1F4-78B483796A2A/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "On TV now",
+      "title": "2026 LET: Amundi German Masters - Day 4",
+      "meta": "SPOTV · Now until 6:40 AM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/75E45C13-621B-44EB-86F1-35C8C3DCB7E1/0-16x9.jpg?width=1280"
     }
   ],
   "my.gov.rtm.tv": [
@@ -174,9 +174,9 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "Ikhtilaf-Rahmat Berbeza Pendapat (Ulangan)",
-      "meta": "TV1 · Now until 5:30 AM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
+      "title": "Surah Al-Mulk (2026)",
+      "meta": "TV1 · Now until 6:02 AM",
+      "image": "https://i.ytimg.com/vi/2_azBTxj9bY/hq720.jpg"
     },
     {
       "source": "On RTMKlik",
