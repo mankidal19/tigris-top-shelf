@@ -1301,7 +1301,7 @@
  },
  "about|series|show champion": {
   "url": "",
-  "at": "2026-12-26"
+  "at": "2027-01-01"
  },
  "about|series|signal": {
   "url": "Crime Thriller Mystery  Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
@@ -1470,6 +1470,10 @@
  "about|series|the story of park s marriage contract": {
   "url": "Drama Fantasy Romance  A time-slip romance drama about the contractual marriage between bachelor Kang Tae Ha and Park Yun Woo, who has traveled to modern day from 19th century Joseon.",
   "at": "2026-12-14"
+ },
+ "about|series|the traitors uk 3": {
+  "url": "",
+  "at": "2027-01-01"
  },
  "about|series|the traitors usa 3": {
   "url": "",
@@ -2655,7 +2659,7 @@
  },
  "series|show champion": {
   "url": null,
-  "at": "2026-12-26"
+  "at": "2027-01-01"
  },
  "series|signal": {
   "url": "https://static.tvmaze.com/uploads/images/original_untouched/220/551561.jpg",
@@ -2720,6 +2724,10 @@
  "series|the story of park s marriage contract": {
   "url": null,
   "at": "2026-12-30"
+ },
+ "series|the traitors uk 3": {
+  "url": null,
+  "at": "2027-01-01"
  },
  "series|the traitors usa 3": {
   "url": null,
@@ -2885,6 +2893,10 @@
   "url": null,
   "at": "2027-01-01"
  },
+ "sports|2026 27 paddy power world darts championship day 18 session 2 quarter finals": {
+  "url": null,
+  "at": "2027-01-01"
+ },
  "sports|2026 27 paddy power world darts championship day 2 session 2 last 128": {
   "url": null,
   "at": "2026-12-12"
@@ -2992,6 +3004,10 @@
  "sports|2026 global champions league verona gcl super cup highlights": {
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/r4805d1784729827.jpg",
   "at": "2026-12-09"
+ },
+ "sports|2026 let amundi german masters day 4": {
+  "url": null,
+  "at": "2027-01-01"
  },
  "sports|2026 let andalucia costa del sol open de espana day 3": {
   "url": null,
@@ -4097,6 +4113,10 @@
   "url": null,
   "at": "2026-12-05"
  },
+ "sports|men s world floorball championships estonia vs singapore": {
+  "url": null,
+  "at": "2027-01-01"
+ },
  "sports|men s world floorball championships japan vs philippines l": {
   "url": null,
   "at": "2026-12-08"
@@ -4425,6 +4445,10 @@
   "url": null,
   "at": "2026-12-29"
  },
+ "sports|sailgp halifax canada day 1": {
+  "url": null,
+  "at": "2027-01-01"
+ },
  "sports|sailgp new york usa day 2": {
   "url": null,
   "at": "2026-12-31"
@@ -4744,6 +4768,10 @@
  "sports|uefa youth league man city vs aek athens md3": {
   "url": null,
   "at": "2026-12-27"
+ },
+ "sports|uefa youth league napoli vs club brugge md6": {
+  "url": null,
+  "at": "2027-01-01"
  },
  "sports|uefa youth league psg vs roma md5": {
   "url": null,
@@ -5252,6 +5280,10 @@
  "youtube|tv2|aasaigal": {
   "url": null,
   "at": "2026-12-30"
+ },
+ "youtube|tv2|air mata azizah": {
+  "url": null,
+  "at": "2027-01-01"
  },
  "youtube|tv2|aku cinta aku rindu": {
   "url": "https://i.ytimg.com/vi/A_MzEMGnPCI/hqdefault.jpg",
@@ -5939,7 +5971,7 @@
  },
  "youtube|tv9|streets the": {
   "url": null,
-  "at": "2026-12-18"
+  "at": "2027-01-01"
  },
  "youtube|tv9|sucilah hati": {
   "url": null,
