@@ -3977,6 +3977,10 @@
   "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
   "at": "2026-12-19"
  },
+ "sports|laliga show matchday 18": {
+  "url": "https://r2.thesportsdb.com/images/media/league/fanart/6am8r81707716890.jpg",
+  "at": "2027-01-01"
+ },
  "sports|laliga valencia vs espanyol": {
   "url": "https://r2.thesportsdb.com/images/media/event/thumb/c3i32k1784904641.jpg",
   "at": "2026-12-20"
@@ -4400,6 +4404,10 @@
  "sports|roshn saudi league 26 27 md 16 al hilal vs abha": {
   "url": null,
   "at": "2026-12-29"
+ },
+ "sports|roshn saudi league 26 27 md 17 al nassr vs al hilal": {
+  "url": null,
+  "at": "2027-01-01"
  },
  "sports|roshn saudi league 26 27 md 9 al ittihad vs al shabab": {
   "url": null,
@@ -5477,6 +5485,10 @@
   "url": null,
   "at": "2026-12-10"
  },
+ "youtube|tv2|the lord of the rings the return of the king": {
+  "url": "https://i.ytimg.com/vi/PjlKlRjrN10/hq720.jpg",
+  "at": "2027-01-01"
+ },
  "youtube|tv2|the lord of the rings the two towers": {
   "url": "https://i.ytimg.com/vi/Q1CCtlJ_oSI/hq720.jpg",
   "at": "2026-12-31"
@@ -5676,6 +5688,10 @@
  "youtube|tv3|nightline 2026 2027": {
   "url": "https://i.ytimg.com/vi/nETDpboX6U8/hq720.jpg",
   "at": "2026-12-07"
+ },
+ "youtube|tv3|perempuan sesudah lafaz": {
+  "url": "https://i.ytimg.com/vi/e9RopiZBL_0/hq720.jpg",
+  "at": "2027-01-01"
  },
  "youtube|tv3|perempuan tidak ternikah": {
   "url": "https://i.ytimg.com/vi/tEex87v5l9A/hq720.jpg",
