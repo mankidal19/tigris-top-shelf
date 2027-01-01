@@ -136,15 +136,9 @@
     },
     {
       "source": "On TV now",
-      "title": "BEYBLADE X (GEN 4)",
-      "meta": "TV3 · Now until 11:30 AM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/AED0C736-D2D2-4E97-B2F6-4FF4A0ACE765/0-16x9.jpg?width=1280"
-    },
-    {
-      "source": "On TV now",
-      "title": "NASI LEMAK KOPI O 2027",
-      "meta": "TV9 · Now until 11:30 AM",
-      "image": "https://i.ytimg.com/vi/ODX6QSQWANA/hqdefault.jpg"
+      "title": "MAKAN VIRAL 2022",
+      "meta": "TV3 · Now until 12:00 PM",
+      "image": "https://i.ytimg.com/vi/tdreSODr0kg/hq720.jpg"
     },
     {
       "source": "On TV now",
@@ -155,8 +149,14 @@
     {
       "source": "On TV now",
       "title": "ONE PIECE: MARINEFORD ARC",
-      "meta": "Animax · Now until 11:40 AM",
+      "meta": "Animax · Now until 12:10 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/D40AFC4A-BD3D-46B2-B1F4-78B483796A2A/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "On TV now",
+      "title": "Rolex Sydney Hobart Yacht Race 2026",
+      "meta": "SPOTV2 · Now until 12:00 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.jpg?width=1280"
     }
   ],
   "my.gov.rtm.tv": [
@@ -174,8 +174,8 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "Eksplorasi Halal (Ulangan)",
-      "meta": "TV1 · Now until 11:30 AM",
+      "title": "Ikhtilaf-Rahmat Berbeza Pendapat (Ulangan)",
+      "meta": "TV1 · Now until 12:00 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
