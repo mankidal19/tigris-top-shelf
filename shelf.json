@@ -129,12 +129,6 @@
   ],
   "com.tm.unifitv.tv": [
     {
-      "source": "On TV now",
-      "title": "Roshn Saudi League 26/27 - MD 17 Al Qadsiah vs Al Khaleej",
-      "meta": "SPOTV · Live · Now until 2:30 AM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/75E45C13-621B-44EB-86F1-35C8C3DCB7E1/0-16x9.jpg?width=1280"
-    },
-    {
       "source": "Live soon",
       "title": "2026/27 Paddy Power World Darts Championship - Day 19 Semi-Finals",
       "meta": "SPOTV2 · Live · 3:30 AM – 7:30 AM",
@@ -142,21 +136,27 @@
     },
     {
       "source": "On TV now",
-      "title": "BUKAN IPAR SEMPURNA",
-      "meta": "TV3 · Now until 2:30 AM",
-      "image": "https://i.ytimg.com/vi/MV4rgagl3ts/hq720.jpg"
+      "title": "KHILAF YANG TERTULIS",
+      "meta": "TV3 · Now until 3:30 AM",
+      "image": "https://i.ytimg.com/vi/_3MMZBse_1Q/hq720.jpg"
     },
     {
       "source": "On TV now",
-      "title": "DI BAWAH LANGITMU",
-      "meta": "TV9 · Now until 2:30 AM",
-      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/01A5D01A-1DAE-4E0F-8003-0B570E9F474E/0-16x9.jpg?width=1280"
+      "title": "AKU",
+      "meta": "TV9 · Now until 3:30 AM",
+      "image": "https://i.ytimg.com/vi/iR3NroUTBy4/hq720.jpg"
     },
     {
       "source": "On TV now",
       "title": "World Dice Tour 4",
       "meta": "tvN HD · Now until 4:10 AM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/E81EA250-61A3-4778-9E6D-4648A2E391A1/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "On TV now",
+      "title": "MAGIC MAKER: HOW TO MAKE MAGIC IN ANOTHER WORLD",
+      "meta": "Animax · Now until 3:10 AM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/D40AFC4A-BD3D-46B2-B1F4-78B483796A2A/0-16x9.jpg?width=1280"
     }
   ],
   "my.gov.rtm.tv": [
@@ -174,8 +174,8 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "Ikonita (Ulangan)",
-      "meta": "TV1 · Now until 2:30 AM",
+      "title": "Keringat Firdausi (Ulangan)",
+      "meta": "TV1 · Now until 3:00 AM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
