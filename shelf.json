@@ -136,12 +136,6 @@
     },
     {
       "source": "On TV now",
-      "title": "WINX CLUB - THE MAGIC IS BACK",
-      "meta": "TV3 · Now until 11:00 AM",
-      "image": "https://i.ytimg.com/vi/_yx3gWbi-S8/hq720.jpg"
-    },
-    {
-      "source": "On TV now",
       "title": "Signal",
       "meta": "tvN HD · Now until 11:55 AM",
       "image": "https://static.tvmaze.com/uploads/images/original_untouched/220/551561.jpg"
@@ -149,7 +143,7 @@
     {
       "source": "On TV now",
       "title": "THE RED RANGER BECOMES AN ADVENTURER IN ANOTHER WORLD",
-      "meta": "Animax · Now until 11:10 AM",
+      "meta": "Animax · Now until 11:40 AM",
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/180052-nVZe4DvOdGHb.jpg"
     },
     {
@@ -157,6 +151,12 @@
       "title": "International Swimming League - The All-Star Match 2026",
       "meta": "SPOTV2 · Now until 1:00 PM",
       "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.jpg?width=1280"
+    },
+    {
+      "source": "On TV now",
+      "title": "UEFA Youth League - Bayern vs Slavia Prague - MD6",
+      "meta": "beIN SPORTS 1 · Now until 12:30 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/A0C43E09-6105-4CD5-9F44-390B57BCA1A5/0-16x9.jpg?width=1280"
     }
   ],
   "my.gov.rtm.tv": [
@@ -174,15 +174,15 @@
     },
     {
       "source": "On RTMKlik",
-      "title": "The Thief Of Bagdad",
-      "meta": "TV1 · Now until 11:30 AM",
-      "image": "https://i.ytimg.com/vi/dIJ2d-zcTSA/hqdefault.jpg"
+      "title": "Pelikpedia (Ulangan)",
+      "meta": "TV1 · Now until 12:00 PM",
+      "image": "https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.jpg?width=1280"
     },
     {
       "source": "On RTMKlik",
-      "title": "Santubong & Sejinjang",
-      "meta": "TV2 · Now until 11:00 AM",
-      "image": "https://i.ytimg.com/vi/J5-ubXpy090/hq720.jpg"
+      "title": "Gig",
+      "meta": "TV2 · Now until 11:55 AM",
+      "image": "https://i.ytimg.com/vi/_734GgHymcs/hq720.jpg"
     }
   ],
   "com.vuclip.viu.tv": [
